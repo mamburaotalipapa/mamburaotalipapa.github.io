@@ -1,0 +1,22 @@
+[
+  {
+    "id": "a967365f-6ab1-4c53-bece-921e19a8000a",
+    "name": "Frank",
+    "rating": 5,
+    "message": "ayos ah. galing naman",
+    "status": "Approved",
+    "date": "Dec 3, 2026",
+    "createdAt": "2026-12-03T10:47:13.657Z",
+    "updatedAt": "2026-12-03T10:47:25.420Z"
+  },
+  {
+    "id": "552492c1-9e33-4aba-b5f9-ba49afd73774",
+    "name": "Mervin",
+    "rating": 5,
+    "message": "Sobrang ganda naman ng project na ito. sulit mamili",
+    "status": "Approved",
+    "date": "Dec 3, 2026",
+    "createdAt": "2026-12-03T09:51:36.707Z",
+    "updatedAt": "2026-12-03T09:52:14.052Z"
+  }
+]
