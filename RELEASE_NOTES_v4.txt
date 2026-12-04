@@ -1,7 +1,10 @@
-Karen’s FreshPalengke v4
+Karen’s FreshPalengke — v4
 
-Update from v3:
-- Activated sample products in Talbos at Dahon so they appear in the customer catalog.
-- Added editable sample selling options and sample stock for Kangkong, Talbos ng Kamote, Dahon ng Sili, Malunggay, Alugbati, Ampalaya, and Sili.
-- Sample prices are placeholders only. Update the actual prices and stock in Admin before accepting real orders.
-- No unrelated website features or layouts changed.
+Base: v3.
+
+Changes:
+- Added individual product photos for Kangkong, Talbos ng Kamote, Dahon ng Sili, Malunggay, Alugbati, Ampalaya, and Sili.
+- Set Kangkong, Talbos ng Kamote, Dahon ng Sili, Malunggay, and Alugbati stock units to tali.
+- Kept Ampalaya and Sili stock units as kg.
+- No prices, stock quantities, or activation states were invented or changed. Configure actual prices and stock in Admin when ready.
+- No unrelated UI or feature changes.
