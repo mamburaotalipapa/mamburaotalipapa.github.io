@@ -1,0 +1,15 @@
+Karen's FreshPalengke v45.14 — Validation Report
+
+PASSED
+- Backend syntax check: node --check backend/server.js
+- Backend health endpoint reports v45.14.
+- New order with 2 kg deducted exactly 2 kg from stock.
+- Cancelling the order restored exactly 2 kg.
+- Repeating the cancellation did not restore stock a second time.
+- Reopening the cancelled order deducted the same quantity again.
+- Insufficient-stock order was rejected with HTTP 409 and stock remained unchanged.
+- Order deduction and restoration entries appeared in inventory movement history with the order reference.
+- Wastage movement updated product stock and was recorded in the movement ledger.
+- ZIP integrity check completed after packaging.
+
+Tested against a temporary copy of the v45.13 project data. No test orders or stock changes were written to the packaged project data.

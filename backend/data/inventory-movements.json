@@ -1,0 +1,47 @@
+[
+  {
+    "id": "25acb008-de85-4bbc-b1be-b807c235675e",
+    "productId": 1,
+    "productName": "Sibuyas",
+    "type": "order-deduction",
+    "quantity": 0.028,
+    "delta": -0.028,
+    "before": 36.972,
+    "after": 36.944,
+    "unit": "kg",
+    "note": "Order FP-73638719-4E27 · estimated conversion from selling price",
+    "orderId": "FP-73638719-4E27",
+    "estimated": true,
+    "createdAt": "2026-12-02T01:07:18.719Z"
+  },
+  {
+    "id": "040b8a0c-1082-4292-b962-306e6c23ba5e",
+    "productId": 1,
+    "productName": "Sibuyas",
+    "type": "order-deduction",
+    "quantity": 0.028,
+    "delta": -0.028,
+    "before": 37,
+    "after": 36.972,
+    "unit": "kg",
+    "note": "Order FP-34238309-D705 · estimated conversion from selling price",
+    "orderId": "FP-34238309-D705",
+    "estimated": true,
+    "createdAt": "2026-11-28T02:50:38.309Z"
+  },
+  {
+    "id": "85b657f5-b3c6-400a-ab62-ed4c18ff1c72",
+    "productId": 1,
+    "productName": "Sibuyas",
+    "type": "order-deduction",
+    "quantity": 1,
+    "delta": -1,
+    "before": 38,
+    "after": 37,
+    "unit": "kg",
+    "note": "Order FP-34238304-8024",
+    "orderId": "FP-34238304-8024",
+    "estimated": false,
+    "createdAt": "2026-11-28T02:50:38.304Z"
+  }
+]

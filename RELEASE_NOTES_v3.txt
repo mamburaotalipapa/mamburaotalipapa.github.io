@@ -1,0 +1,13 @@
+Karen’s FreshPalengke — v3
+
+Base: Karens_FreshPalengke_v2_Complete_Project
+
+Changes in v3:
+- Updated the product-group action label to “Ilagay sa Bayong”.
+- Added the “Talbos at Dahon” category.
+- Grouped Kangkong, Ampalaya, and Sili under the new category.
+- Added Talbos ng Kamote, Dahon ng Sili, Malunggay, and Alugbati as inactive catalog placeholders.
+- New leafy-vegetable placeholders have no invented prices or stock; configure selling options, prices, and stock in Admin before activating them.
+- Updated frontend, backend health/startup, and service-worker version identifiers to v3.
+
+Existing features and workflows are otherwise preserved.
