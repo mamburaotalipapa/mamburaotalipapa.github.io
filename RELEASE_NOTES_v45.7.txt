@@ -1,0 +1,18 @@
+FRESHPALENGKE v45.7 — CENTRALIZED PRODUCT CATALOG & INVENTORY MANAGEMENT
+
+WHAT'S NEW
+- Shared server-side product catalog (names, categories, prices, selling options, stock metadata).
+- One-time migration of the existing browser's v45.6 product edits when the owner first opens the admin dashboard.
+- Public product catalog API so customer devices read the same product data.
+- Centralized stock-in, stock-out, exact-count correction, and spoilage/wastage records.
+- Stock movement history with before/after quantities, timestamp, product, unit, and note.
+- Per-product stock unit and configurable low-stock/reorder threshold.
+- Inventory dashboard summary for total products, low stock, and out-of-stock items.
+- All inventory endpoints require the authenticated admin session.
+
+IMPORTANT
+- Keep backend/data/products.json, backend/data/categories.json, backend/data/catalog-meta.json, backend/data/inventory-movements.json, backend/data/orders.json, backend/.env, and uploads/product-images when moving to a new version.
+- The first admin login in v45.7 migrates the current browser's locally saved v45.6 product catalog once, if one exists. Do not clear browser storage before that first migration.
+- Product stock units are configurable. Review the units and reorder thresholds for each product before relying on inventory figures.
+- Automatic order-based stock deduction is intentionally not enabled in this milestone; it will be tied to the confirmed-order workflow and explicit selling-option stock conversions in the order-management milestone. Adding to cart or submitting an unconfirmed order does not reduce inventory.
+- Use a persistent server disk and back up the backend/data folder.

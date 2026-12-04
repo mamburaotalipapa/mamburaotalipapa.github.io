@@ -1,0 +1,4 @@
+# Example ONLY for Apache hosting. Rename to .htaccess after checking your host supports it.
+<FilesMatch "^(index\.html|sw\.js)$">
+  Header set Cache-Control "no-cache, must-revalidate"
+</FilesMatch>
