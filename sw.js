@@ -1,8 +1,8 @@
 // FreshPalengke v3 — network-first app shell, never cache live API data.
-const CACHE_NAME = 'freshpalengke-v4';
+const CACHE_NAME = 'freshpalengke-v6';
 const CACHE_PREFIX = 'freshpalengke-shell-';
 const APP_SHELL = [
-  './', './index.html', './manifest.webmanifest',
+  './', './index.html', './manifest.webmanifest', './backend/data/products.json', './backend/data/categories.json',
   './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png', './gcash-qr.png',
   './assets/category-photos/market-hero.jpg', './assets/category-photos/vegetables-fruits.jpg',
   './assets/category-photos/meat-chicken.jpg', './assets/category-photos/fish-seafood.jpg',
@@ -44,7 +44,7 @@ self.addEventListener('fetch', event => {
 
   // Live catalog, settings, orders, tracking, payment and admin data must always
   // reach the server. Never store these responses in the offline app cache.
-  if (url.pathname.startsWith('/api/') || url.pathname === '/health' ||
+  if (url.pathname.startsWith('/api/') || url.pathname.endsWith('/backend/data/products.json') || url.pathname.endsWith('/backend/data/categories.json') || url.pathname === '/health' ||
       url.pathname === '/webhook' || url.pathname.startsWith('/gcash-pay/')) return;
 
   event.respondWith((async () => {

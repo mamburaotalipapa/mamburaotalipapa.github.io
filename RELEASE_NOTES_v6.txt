@@ -1,0 +1,12 @@
+Karen's FreshPalengke v6
+
+Changes from v5:
+- GitHub Pages now treats the published products.json and categories.json as the authoritative catalog source.
+- Old fpLocalProducts and fpCategories browser storage no longer overrides the published catalog on github.io.
+- Localhost continues to use the live /api/products backend first, with static JSON fallback.
+- Catalog JSON files are included in the service-worker app shell and bypass the service-worker cache so a published catalog update is not trapped behind an old cached copy.
+- Service-worker cache version and registration URL were advanced to v6 to trigger an update.
+- Reviewed bundled image files: no EXIF metadata or ChatGPT/OpenAI text references were found in the inspected project files. No third-party attribution/license notices were removed.
+
+Important GitHub Pages limitation:
+GitHub Pages is static hosting and cannot run backend/server.js. Customer registration/login, shared reviews and approval, checkout/order persistence, admin management, Messenger webhook/payment automation, uploads and other /api/* features still require a running backend. This release does not pretend those server-dependent features are fully functional on GitHub Pages. They remain available on localhost with the Node.js backend.

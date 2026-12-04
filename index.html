@@ -606,9 +606,18 @@ const products=[
 {id:11,name:"Magic Sarap",cat:"Grocery",emoji:"🧂",desc:"Pampalasa sa pang-araw-araw na luto.",tag:"Per sachet / pack",stock:95,unit:"pack",opts:[["1 sachet",7],["3 sachets",20],["1 pack",48]]},
 {id:12,name:"Toyo",cat:"Grocery",emoji:"🫙",desc:"Pang-adobo at pang-araw-araw na luto.",tag:"Grocery",stock:30,unit:"pack",opts:[["Small bottle",18],["Medium bottle",32],["Large bottle",58]]}
 ];
-// Preserve this browser's existing v45.6 catalog for a one-time migration to the shared server catalog.
+// GitHub Pages must not let an old browser catalog override the current published catalog.
+const fpIsGitHubPages = location.hostname.endsWith('github.io');
 let legacySavedProducts = null;
-try { const savedProducts = JSON.parse(localStorage.getItem("fpLocalProducts") || "null"); if (Array.isArray(savedProducts)) { legacySavedProducts = savedProducts; products.splice(0, products.length, ...savedProducts); } } catch (e) { console.warn("Could not restore saved products", e); }
+let legacySavedCategories = null;
+try {
+  const savedProducts = JSON.parse(localStorage.getItem("fpLocalProducts") || "null");
+  const savedCategories = JSON.parse(localStorage.getItem("fpCategories") || "null");
+  if (Array.isArray(savedProducts)) legacySavedProducts = savedProducts;
+  if (Array.isArray(savedCategories)) legacySavedCategories = savedCategories;
+  if (!fpIsGitHubPages && Array.isArray(savedProducts)) products.splice(0, products.length, ...savedProducts);
+  if (!fpIsGitHubPages && Array.isArray(savedCategories)) categories.splice(0, categories.length, ...savedCategories);
+} catch (e) { console.warn("Could not restore saved catalog", e); }
 let adminAuthenticated = false;
 let productSaveQueue = Promise.resolve();
 function persistProducts(){
@@ -618,7 +627,45 @@ function persistProducts(){
    productSaveQueue=productSaveQueue.then(async()=>{const response=await fetch('/api/admin/products',{method:'PUT',headers:{'Content-Type':'application/json'},credentials:'same-origin',body:JSON.stringify({products:snapshot,categories})});const data=await response.json();if(!response.ok)throw new Error(data.error||'Hindi na-save ang shared product catalog.');}).catch(error=>{console.error('Shared product catalog save failed:',error);toast(error.message||'Hindi na-save ang shared product catalog.');});
  }
 }
-async function refreshCentralProducts(){try{const response=await fetch('/api/products',{cache:'no-store'});if(!response.ok)throw new Error('Product catalog unavailable');const data=await response.json();if(Array.isArray(data.products)){products.splice(0,products.length,...data.products);if(Array.isArray(data.categories)){categories.splice(0,categories.length,...data.categories);localStorage.setItem('fpCategories',JSON.stringify(categories));}localStorage.setItem('fpLocalProducts',JSON.stringify(products));renderStoreCategories();renderProducts();renderHomeRecommendations();renderBestSellers();return;}}catch(error){console.warn('Live product API unavailable; trying the static catalog:',error.message)}try{const [productsResponse,categoriesResponse]=await Promise.all([fetch('backend/data/products.json',{cache:'no-store'}),fetch('backend/data/categories.json',{cache:'no-store'})]);if(!productsResponse.ok||!categoriesResponse.ok)throw new Error('Static catalog files are unavailable');const staticProducts=await productsResponse.json();const staticCategories=await categoriesResponse.json();if(!Array.isArray(staticProducts)||!Array.isArray(staticCategories))throw new Error('Invalid static catalog format');products.splice(0,products.length,...staticProducts);categories.splice(0,categories.length,...staticCategories);localStorage.setItem('fpLocalProducts',JSON.stringify(products));localStorage.setItem('fpCategories',JSON.stringify(categories));renderStoreCategories();renderProducts();renderHomeRecommendations();renderBestSellers();console.info('Loaded FreshPalengke static catalog (GitHub Pages mode).')}catch(staticError){console.warn('Using cached product catalog:',staticError.message)}}
+async function refreshCentralProducts(){
+ const applyCatalog=(nextProducts,nextCategories,source)=>{
+   products.splice(0,products.length,...nextProducts);
+   categories.splice(0,categories.length,...nextCategories);
+   try{localStorage.setItem('fpLocalProducts',JSON.stringify(products));localStorage.setItem('fpCategories',JSON.stringify(categories));}catch(e){console.warn('Catalog cache could not be updated:',e)}
+   renderStoreCategories();renderProducts();renderHomeRecommendations();renderBestSellers();
+   console.info('FreshPalengke catalog loaded from '+source);
+ };
+ // On GitHub Pages, fetch the published static catalog first. This prevents a
+ // stale API path or browser localStorage snapshot from winning over the release.
+ if(fpIsGitHubPages){
+   try{
+     const base=new URL('.',document.baseURI);
+     const [pr,cr]=await Promise.all([
+       fetch(new URL('backend/data/products.json?v=6',base),{cache:'no-store'}),
+       fetch(new URL('backend/data/categories.json?v=6',base),{cache:'no-store'})
+     ]);
+     if(!pr.ok||!cr.ok)throw new Error('Published catalog files unavailable');
+     const [ps,cs]=await Promise.all([pr.json(),cr.json()]);
+     if(!Array.isArray(ps)||!Array.isArray(cs))throw new Error('Invalid static catalog format');
+     applyCatalog(ps,cs,'GitHub Pages');return;
+   }catch(e){console.warn('GitHub static catalog refresh failed:',e.message)}
+ }
+ // Localhost / hosted Node backend remains the preferred live source.
+ try{
+   const response=await fetch('/api/products',{cache:'no-store'});
+   if(!response.ok)throw new Error('Product catalog unavailable');
+   const data=await response.json();
+   if(Array.isArray(data.products)&&Array.isArray(data.categories)){applyCatalog(data.products,data.categories,'backend API');return;}
+   throw new Error('Invalid backend catalog format');
+ }catch(error){console.warn('Live product API unavailable; trying static catalog:',error.message)}
+ try{
+   const [pr,cr]=await Promise.all([fetch('backend/data/products.json?v=6',{cache:'no-store'}),fetch('backend/data/categories.json?v=6',{cache:'no-store'})]);
+   if(!pr.ok||!cr.ok)throw new Error('Static catalog files unavailable');
+   const [ps,cs]=await Promise.all([pr.json(),cr.json()]);
+   if(!Array.isArray(ps)||!Array.isArray(cs))throw new Error('Invalid static catalog format');
+   applyCatalog(ps,cs,'static files');
+ }catch(e){console.warn('Catalog refresh failed; retaining last available catalog:',e.message)}
+}
 async function initializeCentralProducts(){
  const response=await fetch('/api/admin/products',{cache:'no-store',credentials:'same-origin'});const data=await response.json();if(!response.ok)throw new Error(data.error||'Hindi ma-load ang product catalog.');
  if(data.needsMigration){const source=Array.isArray(legacySavedProducts)?legacySavedProducts:data.products;const migrated=await fetch('/api/admin/products/migrate',{method:'POST',headers:{'Content-Type':'application/json'},credentials:'same-origin',body:JSON.stringify({products:source,categories:Array.isArray(legacySavedCategories)?legacySavedCategories:categories})});const result=await migrated.json();if(!migrated.ok)throw new Error(result.error||'Hindi na-migrate ang existing products.');products.splice(0,products.length,...result.products);if(Array.isArray(result.categories))categories.splice(0,categories.length,...result.categories);}
@@ -660,8 +707,8 @@ async function refreshProductImages() {
 }
 const defaultCategories=[{"name":"Gulay","icon":"🥬"},{"name":"Prutas","icon":"🍎"},{"name":"Isda at Seafood","icon":"🐟"},{"name":"Karne","icon":"🥩"},{"name":"Manok","icon":"🍗"},{"name":"Itlog","icon":"🥚"},{"name":"Bigas","icon":"🍚"},{"name":"Frozen Food","icon":"🧊"},{"name":"Daing at Tuyô","icon":"🐟"},{"name":"Grocery at Pangluto","icon":"🛒"},{"name":"Talbos at Dahon","icon":"🌿"}];
 let categories=defaultCategories.map(x=>({...x}));
-let legacySavedCategories=null;
-try{const savedCats=JSON.parse(localStorage.getItem("fpCategories")||"null");if(Array.isArray(savedCats)){legacySavedCategories=savedCats;categories=savedCats;}}catch(e){console.warn("Could not restore categories",e)}
+// Keep legacy categories only for localhost migration; GitHub Pages uses the published JSON.
+if(!fpIsGitHubPages && !Array.isArray(legacySavedCategories)){try{const savedCats=JSON.parse(localStorage.getItem("fpCategories")||"null");if(Array.isArray(savedCats)){legacySavedCategories=savedCats;categories=savedCats;}}catch(e){console.warn("Could not restore categories",e)}}
 function persistCategories(){try{localStorage.setItem("fpCategories",JSON.stringify(categories));if(adminAuthenticated)persistProducts();}catch(e){toast("Hindi ma-save ang categories sa browser storage.");}}
 function renderStoreCategories(){
  const el=document.getElementById("storeCategoryButtons");
@@ -1242,7 +1289,7 @@ function updateNetworkNotice(){const banner=document.getElementById('networkStat
 window.addEventListener('online',updateNetworkNotice);window.addEventListener('offline',updateNetworkNotice);updateNetworkNotice();
 if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost'||location.hostname==='127.0.0.1')){
   window.addEventListener('load',()=>{
-    navigator.serviceWorker.register('./sw.js?v=46.06',{updateViaCache:'none'}).then(reg=>{
+    navigator.serviceWorker.register('./sw.js?v=6.0',{updateViaCache:'none'}).then(reg=>{
       reg.update().catch(()=>{});
       console.info('FreshPalengke offline app shell v45.84 is ready.');
     }).catch(err=>console.warn('PWA service worker registration failed:',err));
