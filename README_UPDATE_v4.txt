@@ -1,17 +1,7 @@
-Karen's FreshPalengke v4 – Controlled Android Catalog Refresh Test
+Karen’s FreshPalengke v4
 
-Base: v1 (restored from v46.34 as the clean baseline).
+Base: v3.
 
-Only functional change in this test:
-- The 30-second central catalog refresh still runs.
-- It now compares the received products and categories with the current in-memory catalog.
-- The main product grid and home recommendations are re-rendered only when products or categories actually changed.
-- Store categories are re-rendered only when categories changed.
-- Best Sellers refresh behavior is retained.
+Talbos at Dahon products are active for store preview with demo prices and stock. Leafy products are sold per tali; Ampalaya and Sili are per kilo. Individual product photos are bundled in uploads/product-images and served through /api/product-images.
 
-Purpose:
-Isolate whether replacing the product-card DOM during unchanged periodic catalog checks contributes to the Android product-image area expanding while scrolling.
-
-No product image CSS, image markup, lazy-loading settings, layout, payment flow, checkout, or other features were intentionally changed.
-
-Please test on the same Android phone and in the same way as before: open the store, scroll down through All Products, then scroll back up. This is a diagnostic test, not yet a confirmed permanent fix.
+Demo values: ₱15 per tali, Ampalaya ₱80/kg, Sili ₱120/kg; stock 10 each. Replace these with actual store prices and inventory in Admin before accepting real orders.

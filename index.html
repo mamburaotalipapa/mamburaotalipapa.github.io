@@ -628,14 +628,6 @@ async function initializeCentralProducts(){
 let productImages = {};
 function categoryPhotoForProduct(product){
  const cat=String(product?.cat||'').toLowerCase(),name=String(product?.name||'').toLowerCase(),key=cat+' '+name;
- // Product-specific Talbos at Dahon photos; admin-uploaded photos still take priority.
- if(/kangkong/.test(name))return './assets/product-photos/kangkong.webp';
- if(/talbos ng kamote/.test(name))return './assets/product-photos/talbos-kamote.webp';
- if(/dahon ng sili/.test(name))return './assets/product-photos/dahon-sili.webp';
- if(/malunggay/.test(name))return './assets/product-photos/malunggay.webp';
- if(/alugbati/.test(name))return './assets/product-photos/alugbati.webp';
- if(/ampalaya/.test(name))return './assets/product-photos/ampalaya.webp';
- if(/sili/.test(name))return './assets/product-photos/sili.webp';
  // Representative lightweight product photos; an admin-uploaded photo always takes priority.
  if(/kamatis|tomato/.test(key))return './assets/product-photos/tomatoes.webp';
  if(/sibuyas|onion/.test(key))return './assets/product-photos/onions.webp';
