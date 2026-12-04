@@ -1,0 +1,9 @@
+Karen’s FreshPalengke v5
+
+Update from v4:
+- Fixed first-admin catalog migration so it uses the bundled shared server catalog, not an older browser-local catalog.
+- Marked the bundled catalog as initialized so stale localStorage cannot overwrite the included product/category data during first admin access.
+- Preserved the active Talbos at Dahon category and its seven sample products with editable sample prices and stock.
+- Updated frontend, backend, and service-worker version identifiers to v5.
+
+No unrelated design or feature changes. Sample prices and stock remain editable in Admin.

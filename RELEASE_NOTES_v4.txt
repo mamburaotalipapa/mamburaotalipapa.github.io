@@ -1,0 +1,10 @@
+Karen’s FreshPalengke — v4
+
+Base: v3.
+
+Changes:
+- Added individual product photos for Kangkong, Talbos ng Kamote, Dahon ng Sili, Malunggay, Alugbati, Ampalaya, and Sili.
+- Set Kangkong, Talbos ng Kamote, Dahon ng Sili, Malunggay, and Alugbati stock units to tali.
+- Kept Ampalaya and Sili stock units as kg.
+- No prices, stock quantities, or activation states were invented or changed. Configure actual prices and stock in Admin when ready.
+- No unrelated UI or feature changes.
