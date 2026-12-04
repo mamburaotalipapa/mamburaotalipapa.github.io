@@ -1,5 +1,5 @@
-// FreshPalengke v4 — network-first app shell, never cache live API data.
-const CACHE_NAME = 'freshpalengke-v4';
+// FreshPalengke v5 — network-first app shell, never cache live API data.
+const CACHE_NAME = 'freshpalengke-v5';
 const CACHE_PREFIX = 'freshpalengke-shell-';
 const APP_SHELL = [
   './', './index.html', './manifest.webmanifest',

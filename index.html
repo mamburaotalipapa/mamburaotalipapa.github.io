@@ -10,7 +10,7 @@
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
 <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
-<title>Karen's FreshPalengke</title><meta name="application-version" content="v4">
+<title>Karen's FreshPalengke</title><meta name="application-version" content="v5">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
@@ -621,7 +621,7 @@ function persistProducts(){
 async function refreshCentralProducts(){try{const response=await fetch('/api/products',{cache:'no-store'});if(!response.ok)throw new Error('Product catalog unavailable');const data=await response.json();if(Array.isArray(data.products)){products.splice(0,products.length,...data.products);if(Array.isArray(data.categories)){categories.splice(0,categories.length,...data.categories);localStorage.setItem('fpCategories',JSON.stringify(categories));}localStorage.setItem('fpLocalProducts',JSON.stringify(products));renderStoreCategories();renderProducts();renderHomeRecommendations();renderBestSellers();}}catch(error){console.warn('Using cached product catalog:',error.message)}}
 async function initializeCentralProducts(){
  const response=await fetch('/api/admin/products',{cache:'no-store',credentials:'same-origin'});const data=await response.json();if(!response.ok)throw new Error(data.error||'Hindi ma-load ang product catalog.');
- if(data.needsMigration){const source=Array.isArray(legacySavedProducts)?legacySavedProducts:data.products;const migrated=await fetch('/api/admin/products/migrate',{method:'POST',headers:{'Content-Type':'application/json'},credentials:'same-origin',body:JSON.stringify({products:source,categories:Array.isArray(legacySavedCategories)?legacySavedCategories:categories})});const result=await migrated.json();if(!migrated.ok)throw new Error(result.error||'Hindi na-migrate ang existing products.');products.splice(0,products.length,...result.products);if(Array.isArray(result.categories))categories.splice(0,categories.length,...result.categories);}
+ if(data.needsMigration){const source=Array.isArray(data.products)?data.products:[];const sourceCategories=Array.isArray(data.categories)?data.categories:categories;const migrated=await fetch('/api/admin/products/migrate',{method:'POST',headers:{'Content-Type':'application/json'},credentials:'same-origin',body:JSON.stringify({products:source,categories:sourceCategories})});const result=await migrated.json();if(!migrated.ok)throw new Error(result.error||'Hindi na-migrate ang existing products.');products.splice(0,products.length,...result.products);if(Array.isArray(result.categories))categories.splice(0,categories.length,...result.categories);}
  else {products.splice(0,products.length,...data.products);if(Array.isArray(data.categories))categories.splice(0,categories.length,...data.categories);}
  adminAuthenticated=true;localStorage.setItem('fpLocalProducts',JSON.stringify(products));renderStoreCategories();renderProducts();
 }
