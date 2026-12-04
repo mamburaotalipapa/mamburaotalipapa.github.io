@@ -1,0 +1,6 @@
+FreshPalengke v5 – GitHub Pages static catalog fallback
+
+- Keeps the existing live /api/products catalog as the first choice for the local Node.js backend.
+- If the API is unavailable (such as on GitHub Pages), loads backend/data/products.json and backend/data/categories.json as a read-only static catalog.
+- This makes the Talbos at Dahon category and its active demo products visible on GitHub Pages without changing checkout, admin, payments, or other features.
+- GitHub Pages remains a static frontend: backend-dependent actions still require the Node.js backend to be hosted separately.
