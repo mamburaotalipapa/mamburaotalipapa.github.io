@@ -1,0 +1,11 @@
+Karen's FreshPalengke — v1
+Base: Official working project v46.06
+
+Scope: Mobile shopping visibility and compactness.
+- Reduced mobile page and product-grid spacing so products sit closer together.
+- Tightened product card spacing while preserving readable product names, prices, and buttons.
+- Improved visibility and touch size of quantity controls in Cart/Bayong and product selection.
+- Made mobile product-option rows more compact while retaining the existing selectable selling options and prices.
+- Existing selling options remain admin-configurable, including custom units such as tali, piraso, pack, and kilo.
+
+No product catalog data, pricing, checkout/payment logic, or admin workflows intentionally changed.

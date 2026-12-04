@@ -6,7 +6,7 @@
     "emoji": "🧅",
     "desc": "Piliin ang size o bumili per kilo.",
     "tag": "Tingi available",
-    "stock": 36.916,
+    "stock": 36.972,
     "unit": "mixed",
     "opts": [
       [
@@ -45,7 +45,7 @@
     "emoji": "🍅",
     "desc": "Naka-plastic pack o per timbang.",
     "tag": "Pre-packed",
-    "stock": 23.8,
+    "stock": 24,
     "unit": "mixed",
     "opts": [
       [
@@ -72,7 +72,7 @@
     "emoji": "🧄",
     "desc": "Tingi, naka-pack o per timbang.",
     "tag": "Tingi available",
-    "stock": 19.955,
+    "stock": 20,
     "unit": "mixed",
     "opts": [
       [
@@ -142,7 +142,7 @@
     "emoji": "🐟",
     "desc": "Fresh market item; final weight to confirm.",
     "tag": "Fresh catch",
-    "stock": 15.75,
+    "stock": 16,
     "unit": "weight",
     "opts": [
       [
@@ -169,7 +169,7 @@
     "emoji": "🐠",
     "desc": "Piliin ang estimated weight.",
     "tag": "Fresh catch",
-    "stock": 9.2,
+    "stock": 10,
     "unit": "weight",
     "opts": [
       [
@@ -227,7 +227,7 @@
     "emoji": "🍗",
     "desc": "Whole o by weight; confirm sa order.",
     "tag": "Fresh today",
-    "stock": 13.75,
+    "stock": 14,
     "unit": "mixed",
     "opts": [
       [
@@ -398,7 +398,7 @@
     "emoji": "🫗",
     "desc": "Cooking essential.",
     "tag": "Grocery",
-    "stock": 41,
+    "stock": 42,
     "unit": "pack",
     "opts": [
       [
@@ -467,5 +467,142 @@
     "active": true,
     "stockUnit": "pcs",
     "lowStockThreshold": 5
+  },
+  {
+    "id": 18,
+    "name": "Kangkong",
+    "cat": "Talbos at Dahon",
+    "emoji": "🌿",
+    "desc": "Fresh kangkong. Available per tali.",
+    "tag": "Available",
+    "stock": 10,
+    "unit": "custom",
+    "stockUnit": "tali",
+    "lowStockThreshold": 2,
+    "opts": [
+      [
+        "1 tali",
+        15
+      ],
+      [
+        "2 tali",
+        10
+      ]
+    ],
+    "active": true
+  },
+  {
+    "id": 20,
+    "name": "Ampalaya",
+    "cat": "Talbos at Dahon",
+    "emoji": "🥒",
+    "desc": "Fresh ampalaya. Available per kilo.",
+    "tag": "Available",
+    "stock": 10,
+    "unit": "custom",
+    "stockUnit": "kg",
+    "lowStockThreshold": 2,
+    "opts": [
+      [
+        "1 kilo",
+        80
+      ]
+    ],
+    "active": true
+  },
+  {
+    "id": 25,
+    "name": "Sili",
+    "cat": "Talbos at Dahon",
+    "emoji": "🌶️",
+    "desc": "Fresh sili. Available per kilo.",
+    "tag": "Available",
+    "stock": 10,
+    "unit": "custom",
+    "stockUnit": "kg",
+    "lowStockThreshold": 2,
+    "opts": [
+      [
+        "1 kilo",
+        120
+      ]
+    ],
+    "active": true
+  },
+  {
+    "id": 73,
+    "name": "Talbos ng Kamote",
+    "cat": "Talbos at Dahon",
+    "emoji": "🍃",
+    "desc": "Fresh talbos ng kamote. Available per tali.",
+    "tag": "Available",
+    "stock": 10,
+    "unit": "custom",
+    "stockUnit": "tali",
+    "lowStockThreshold": 2,
+    "opts": [
+      [
+        "1 tali",
+        15
+      ]
+    ],
+    "active": true
+  },
+  {
+    "id": 74,
+    "name": "Dahon ng Sili",
+    "cat": "Talbos at Dahon",
+    "emoji": "🌿",
+    "desc": "Fresh dahon ng sili. Available per tali.",
+    "tag": "Available",
+    "stock": 10,
+    "unit": "custom",
+    "stockUnit": "tali",
+    "lowStockThreshold": 2,
+    "opts": [
+      [
+        "1 tali",
+        15
+      ]
+    ],
+    "active": true
+  },
+  {
+    "id": 75,
+    "name": "Malunggay",
+    "cat": "Talbos at Dahon",
+    "emoji": "🍃",
+    "desc": "Fresh malunggay. Available per tali.",
+    "tag": "Available",
+    "stock": 10,
+    "unit": "custom",
+    "stockUnit": "tali",
+    "lowStockThreshold": 2,
+    "opts": [
+      [
+        "1 tali",
+        15
+      ]
+    ],
+    "active": true
+  },
+  {
+    "id": 76,
+    "name": "Alugbati",
+    "cat": "Talbos at Dahon",
+    "emoji": "🌿",
+    "desc": "Fresh alugbati. Available per tali.",
+    "tag": "Available",
+    "stock": 10,
+    "unit": "custom",
+    "stockUnit": "tali",
+    "lowStockThreshold": 2,
+    "opts": [
+      [
+        "1 tali",
+        15
+      ]
+    ],
+    "active": true
   }
 ]

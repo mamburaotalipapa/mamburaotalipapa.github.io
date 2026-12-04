@@ -5,85 +5,67 @@
   "address": "",
   "operatingHours": "",
   "deliveryFee": 0,
-  "deliveryFeeEnabled": true,
   "freeDeliveryMinimum": 0,
   "minimumOrder": 0,
+  "acceptOrders": true,
+  "municipality": "Mamburao",
   "deliveryAreas": [
     {
       "name": "Barangay Payompon",
-      "fee": 0,
+      "fee": 0.0,
       "active": true
     },
     {
       "name": "Barangay 1",
-      "fee": 0,
+      "fee": 0.0,
       "active": true
     },
     {
       "name": "Barangay 2",
-      "fee": 0,
+      "fee": 0.0,
       "active": true
     },
     {
       "name": "Barangay 3",
-      "fee": 0,
+      "fee": 0.0,
       "active": true
     },
     {
       "name": "Barangay 4",
-      "fee": 0,
+      "fee": 0.0,
       "active": true
     },
     {
       "name": "Barangay 5",
-      "fee": 0,
+      "fee": 0.0,
       "active": true
     },
     {
       "name": "Barangay 6",
-      "fee": 0,
+      "fee": 0.0,
       "active": true
     },
     {
       "name": "Barangay 7",
-      "fee": 0,
+      "fee": 0.0,
       "active": true
     },
     {
       "name": "Barangay 8",
-      "fee": 0,
+      "fee": 0.0,
       "active": true
     },
     {
       "name": "Barangay Tayamaan",
-      "fee": 0,
+      "fee": 0.0,
       "active": true
     },
     {
       "name": "GCFI",
-      "fee": 0,
+      "fee": 0.0,
       "active": true
     }
   ],
-  "gcashEnabled": true,
   "gcashAccountName": "Karen's FreshPalengke",
-  "gcashNumber": "09057419487",
-  "bankTransferEnabled": false,
-  "bankName": "",
-  "bankAccountName": "",
-  "bankAccountNumber": "",
-  "banners": [
-    {
-      "id": "homepage-main",
-      "badgeText": "PROMO NGAYON!",
-      "title": "Preskong Gulay, Preskong Presyo!",
-      "subtitle": "Sulit na gulay at grocery araw-araw",
-      "ctaText": "Mamili na!",
-      "filterCategory": "",
-      "imageUrl": "",
-      "isActive": false
-    }
-  ],
-  "acceptOrders": true,
-  "updatedAt": "2026-12-03T10:51:39.587Z"
+  "gcashNumber": "09057419487"
 }

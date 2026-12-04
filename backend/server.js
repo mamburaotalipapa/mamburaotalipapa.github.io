@@ -306,7 +306,7 @@ app.post('/api/admin/promotions', requireAdmin, (req,res)=>{
 });
 app.patch('/api/admin/promotions/:id', requireAdmin, (req,res)=>{const promotions=readJsonFile(PROMOTIONS_FILE,[]),promo=promotions.find(x=>x.id===req.params.id);if(!promo)return res.status(404).json({error:'Voucher not found.'});promo.active=Boolean(req.body?.active);fs.writeFileSync(PROMOTIONS_FILE,JSON.stringify(promotions,null,2),'utf8');res.json({promotion:promo,promotions});});
 
-app.get('/health', (req, res) => res.set('Cache-Control','no-store').json({ status: 'online', project: "Karen's FreshPalengke", version: 'v46.06' }));
+app.get('/health', (req, res) => res.set('Cache-Control','no-store').json({ status: 'online', project: "Karen's FreshPalengke", version: 'v4' }));
 
 // Admin Dashboard reads real orders from the same persistent server-side store used by checkout.
 // Public customer tracking: require both order number and the exact mobile number on record.
@@ -864,4 +864,4 @@ app.use(express.static(ROOT, { extensions: ['html'], setHeaders: (res, filePath)
   }
 } }));
 app.get('*', (req, res) => res.set('Cache-Control','no-cache, no-store, must-revalidate').sendFile(path.join(ROOT, 'index.html')));
-app.listen(PORT, () => console.log(`FreshPalengke v46.06 server running at http://localhost:${PORT}`));
+app.listen(PORT, () => console.log(`FreshPalengke v4 server running at http://localhost:${PORT}`));
