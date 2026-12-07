@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: karens-freshpalengke
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    plan: starter
+    disk:
+      name: freshpalengke-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: FIREBASE_PROJECT_ID
+        value: mamburaotalipapa
+      - key: DATA_DIR
+        value: /var/data/data
+      - key: PRODUCT_IMAGES_DIR
+        value: /var/data/product-images
+      - key: PROMO_BANNERS_DIR
+        value: /var/data/promo-banners
+      - key: FIREBASE_SERVICE_ACCOUNT_JSON
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
