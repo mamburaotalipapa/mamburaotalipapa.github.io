@@ -1,0 +1,1315 @@
+[
+  {
+    "id": 1,
+    "name": "Sibuyas",
+    "cat": "Gulay",
+    "emoji": "🧅",
+    "desc": "Piliin ang size o bumili per kilo.",
+    "tag": "Tingi available",
+    "stock": 36.972,
+    "unit": "mixed",
+    "opts": [
+      [
+        "1 maliit na piraso",
+        5
+      ],
+      [
+        "1 katamtamang piraso",
+        10
+      ],
+      [
+        "1 malaking piraso",
+        15
+      ],
+      [
+        "¼ kilo",
+        45
+      ],
+      [
+        "½ kilo",
+        90
+      ],
+      [
+        "1 kilo",
+        180
+      ]
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Kamatis",
+    "cat": "Gulay",
+    "emoji": "🍅",
+    "desc": "Naka-plastic pack o per timbang.",
+    "tag": "Pre-packed",
+    "stock": 24,
+    "unit": "mixed",
+    "opts": [
+      [
+        "1 plastic pack (4–5 pcs)",
+        20
+      ],
+      [
+        "½ kilo",
+        50
+      ],
+      [
+        "1 kilo",
+        100
+      ]
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Bawang",
+    "cat": "Gulay",
+    "emoji": "🧄",
+    "desc": "Tingi, naka-pack o per timbang.",
+    "tag": "Tingi available",
+    "stock": 20,
+    "unit": "mixed",
+    "opts": [
+      [
+        "1 maliit na piraso",
+        5
+      ],
+      [
+        "1 malaking piraso",
+        10
+      ],
+      [
+        "1 small pack",
+        20
+      ],
+      [
+        "¼ kilo",
+        55
+      ],
+      [
+        "½ kilo",
+        110
+      ],
+      [
+        "1 kilo",
+        220
+      ]
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Talong",
+    "cat": "Gulay",
+    "emoji": "🍆",
+    "desc": "Puwedeng tingi o per kilo.",
+    "tag": "Fresh today",
+    "stock": 18,
+    "unit": "mixed",
+    "opts": [
+      [
+        "₱10 na tingi",
+        10
+      ],
+      [
+        "₱20 na tingi",
+        20
+      ],
+      [
+        "½ kilo",
+        45
+      ],
+      [
+        "1 kilo",
+        90
+      ]
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Tilapia",
+    "cat": "Isda at Seafood",
+    "emoji": "🐟",
+    "desc": "Fresh market item; final weight to confirm.",
+    "tag": "Fresh catch",
+    "stock": 16,
+    "unit": "weight",
+    "opts": [
+      [
+        "¼ kilo (estimated)",
+        48
+      ],
+      [
+        "½ kilo (estimated)",
+        95
+      ],
+      [
+        "1 kilo (estimated)",
+        190
+      ]
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Bangus",
+    "cat": "Isda at Seafood",
+    "emoji": "🐠",
+    "desc": "Piliin ang estimated weight.",
+    "tag": "Fresh catch",
+    "stock": 10,
+    "unit": "weight",
+    "opts": [
+      [
+        "1 piraso (estimated)",
+        160
+      ],
+      [
+        "¼ kilo (estimated)",
+        50
+      ],
+      [
+        "½ kilo (estimated)",
+        100
+      ],
+      [
+        "1 kilo (estimated)",
+        200
+      ]
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Baboy",
+    "cat": "Karne",
+    "emoji": "🥩",
+    "desc": "Presyo depende sa cut at final timbang.",
+    "tag": "Fresh today",
+    "stock": 12,
+    "unit": "weight",
+    "opts": [
+      [
+        "¼ kilo (estimated)",
+        95
+      ],
+      [
+        "½ kilo (estimated)",
+        190
+      ],
+      [
+        "1 kilo (estimated)",
+        380
+      ]
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Manok",
+    "cat": "Manok",
+    "emoji": "🍗",
+    "desc": "Whole o by weight; confirm sa order.",
+    "tag": "Fresh today",
+    "stock": 14,
+    "unit": "mixed",
+    "opts": [
+      [
+        "¼ kilo (estimated)",
+        53
+      ],
+      [
+        "½ kilo (estimated)",
+        105
+      ],
+      [
+        "1 kilo (estimated)",
+        210
+      ],
+      [
+        "1 whole chicken (estimated)",
+        260
+      ]
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Sinandomeng",
+    "cat": "Bigas",
+    "emoji": "🍚",
+    "desc": "Puwedeng retail o isang kaban (25kg).",
+    "tag": "Bigas · Retail / Kaban",
+    "stock": 180,
+    "unit": "rice",
+    "opts": [
+      [
+        "1 kilo · retail",
+        55
+      ],
+      [
+        "2 kilo · retail",
+        110
+      ],
+      [
+        "5 kilo · retail",
+        275
+      ],
+      [
+        "10 kilo · retail",
+        550
+      ],
+      [
+        "1 kaban (25kg)",
+        1350
+      ]
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Dinorado",
+    "cat": "Bigas",
+    "emoji": "🍚",
+    "desc": "Dinorado rice · retail o isang kaban (25kg).",
+    "tag": "Bigas · Retail / Kaban",
+    "stock": 120,
+    "unit": "rice",
+    "opts": [
+      [
+        "1 kilo · retail",
+        65
+      ],
+      [
+        "2 kilo · retail",
+        130
+      ],
+      [
+        "5 kilo · retail",
+        325
+      ],
+      [
+        "10 kilo · retail",
+        650
+      ],
+      [
+        "1 kaban (25kg)",
+        1600
+      ]
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Jasmine Rice",
+    "cat": "Bigas",
+    "emoji": "🍚",
+    "desc": "Jasmine rice · retail o isang kaban (25kg).",
+    "tag": "Bigas · Retail / Kaban",
+    "stock": 100,
+    "unit": "rice",
+    "opts": [
+      [
+        "1 kilo · retail",
+        70
+      ],
+      [
+        "2 kilo · retail",
+        140
+      ],
+      [
+        "5 kilo · retail",
+        350
+      ],
+      [
+        "10 kilo · retail",
+        700
+      ],
+      [
+        "1 kaban (25kg)",
+        1725
+      ]
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Well-Milled Rice",
+    "cat": "Bigas",
+    "emoji": "🍚",
+    "desc": "Well-milled rice · retail o isang kaban (25kg).",
+    "tag": "Bigas · Retail / Kaban",
+    "stock": 150,
+    "unit": "rice",
+    "opts": [
+      [
+        "1 kilo · retail",
+        50
+      ],
+      [
+        "2 kilo · retail",
+        100
+      ],
+      [
+        "5 kilo · retail",
+        250
+      ],
+      [
+        "10 kilo · retail",
+        500
+      ],
+      [
+        "1 kaban (25kg)",
+        1225
+      ]
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Mantika",
+    "cat": "Grocery at Pangluto",
+    "emoji": "🫗",
+    "desc": "Cooking essential.",
+    "tag": "Grocery",
+    "stock": 42,
+    "unit": "pack",
+    "opts": [
+      [
+        "1 small pouch",
+        25
+      ],
+      [
+        "1 litro",
+        95
+      ]
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Magic Sarap",
+    "cat": "Grocery at Pangluto",
+    "emoji": "🧂",
+    "desc": "Pampalasa sa pang-araw-araw na luto.",
+    "tag": "Per sachet / pack",
+    "stock": 95,
+    "unit": "pack",
+    "opts": [
+      [
+        "1 sachet",
+        7
+      ],
+      [
+        "3 sachets",
+        20
+      ],
+      [
+        "1 pack",
+        48
+      ]
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Toyo",
+    "cat": "Grocery at Pangluto",
+    "emoji": "🫙",
+    "desc": "Pang-adobo at pang-araw-araw na luto.",
+    "tag": "Grocery",
+    "stock": 30,
+    "unit": "pack",
+    "opts": [
+      [
+        "Small bottle",
+        18
+      ],
+      [
+        "Medium bottle",
+        32
+      ],
+      [
+        "Large bottle",
+        58
+      ]
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Repolyo",
+    "cat": "Gulay",
+    "emoji": "🥬",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "kg",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 17,
+    "name": "Pechay",
+    "cat": "Gulay",
+    "emoji": "🥬",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "kg",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 18,
+    "name": "Kangkong",
+    "cat": "Talbos at Dahon",
+    "emoji": "🌿",
+    "desc": "Fresh kangkong. Available per tali.",
+    "tag": "Available",
+    "stock": 10,
+    "unit": "custom",
+    "stockUnit": "tali",
+    "lowStockThreshold": 2,
+    "opts": [
+      [
+        "1 tali",
+        15
+      ]
+    ],
+    "active": true
+  },
+  {
+    "id": 19,
+    "name": "Kalabasa",
+    "cat": "Gulay",
+    "emoji": "🎃",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "kg",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 20,
+    "name": "Ampalaya",
+    "cat": "Talbos at Dahon",
+    "emoji": "🥒",
+    "desc": "Fresh ampalaya. Available per kilo.",
+    "tag": "Available",
+    "stock": 10,
+    "unit": "custom",
+    "stockUnit": "kg",
+    "lowStockThreshold": 2,
+    "opts": [
+      [
+        "1 kilo",
+        80
+      ]
+    ],
+    "active": true
+  },
+  {
+    "id": 21,
+    "name": "Sitaw",
+    "cat": "Gulay",
+    "emoji": "🫛",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "kg",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 22,
+    "name": "Patatas",
+    "cat": "Gulay",
+    "emoji": "🥔",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "kg",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 23,
+    "name": "Carrots",
+    "cat": "Gulay",
+    "emoji": "🥕",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "kg",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 24,
+    "name": "Sayote",
+    "cat": "Gulay",
+    "emoji": "🥑",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "kg",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 25,
+    "name": "Sili",
+    "cat": "Talbos at Dahon",
+    "emoji": "🌶️",
+    "desc": "Fresh sili. Available per kilo.",
+    "tag": "Available",
+    "stock": 10,
+    "unit": "custom",
+    "stockUnit": "kg",
+    "lowStockThreshold": 2,
+    "opts": [
+      [
+        "1 kilo",
+        120
+      ]
+    ],
+    "active": true
+  },
+  {
+    "id": 26,
+    "name": "Luya",
+    "cat": "Gulay",
+    "emoji": "🫚",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "kg",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 27,
+    "name": "Pipino",
+    "cat": "Gulay",
+    "emoji": "🥒",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "kg",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 28,
+    "name": "Saging",
+    "cat": "Prutas",
+    "emoji": "🍌",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "kg",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 29,
+    "name": "Mangga",
+    "cat": "Prutas",
+    "emoji": "🥭",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "kg",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 30,
+    "name": "Papaya",
+    "cat": "Prutas",
+    "emoji": "🍈",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "kg",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 31,
+    "name": "Pakwan",
+    "cat": "Prutas",
+    "emoji": "🍉",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "kg",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 32,
+    "name": "Pinya",
+    "cat": "Prutas",
+    "emoji": "🍍",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "pcs",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 33,
+    "name": "Dalandan",
+    "cat": "Prutas",
+    "emoji": "🍊",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "kg",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 34,
+    "name": "Avocado",
+    "cat": "Prutas",
+    "emoji": "🥑",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "kg",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 35,
+    "name": "Galunggong",
+    "cat": "Isda at Seafood",
+    "emoji": "🐟",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "kg",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 36,
+    "name": "Tulingan",
+    "cat": "Isda at Seafood",
+    "emoji": "🐟",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "kg",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 37,
+    "name": "Tamban",
+    "cat": "Isda at Seafood",
+    "emoji": "🐟",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "kg",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 38,
+    "name": "Hipon",
+    "cat": "Isda at Seafood",
+    "emoji": "🦐",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "kg",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 39,
+    "name": "Pusit",
+    "cat": "Isda at Seafood",
+    "emoji": "🦑",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "kg",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 40,
+    "name": "Tahong",
+    "cat": "Isda at Seafood",
+    "emoji": "🦪",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "kg",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 41,
+    "name": "Liempo",
+    "cat": "Karne",
+    "emoji": "🥩",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "kg",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 42,
+    "name": "Kasim",
+    "cat": "Karne",
+    "emoji": "🥩",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "kg",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 43,
+    "name": "Pata ng Baboy",
+    "cat": "Karne",
+    "emoji": "🥩",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "kg",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 44,
+    "name": "Baka",
+    "cat": "Karne",
+    "emoji": "🥩",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "kg",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 45,
+    "name": "Giniling na Baboy",
+    "cat": "Karne",
+    "emoji": "🥩",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "kg",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 46,
+    "name": "Chicken Breast",
+    "cat": "Manok",
+    "emoji": "🍗",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "kg",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 47,
+    "name": "Chicken Wings",
+    "cat": "Manok",
+    "emoji": "🍗",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "kg",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 48,
+    "name": "Chicken Leg Quarter",
+    "cat": "Manok",
+    "emoji": "🍗",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "kg",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 49,
+    "name": "Itlog ng Manok",
+    "cat": "Itlog",
+    "emoji": "🥚",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "pcs",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 50,
+    "name": "Itlog ng Pato",
+    "cat": "Itlog",
+    "emoji": "🥚",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "pcs",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 51,
+    "name": "Regular Milled Rice",
+    "cat": "Bigas",
+    "emoji": "🍚",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "kg",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 52,
+    "name": "Premium Rice",
+    "cat": "Bigas",
+    "emoji": "🍚",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "kg",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 53,
+    "name": "Hotdog",
+    "cat": "Frozen Food",
+    "emoji": "🌭",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "pack",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 54,
+    "name": "Longganisa",
+    "cat": "Frozen Food",
+    "emoji": "🌭",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "pack",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 55,
+    "name": "Tocino",
+    "cat": "Frozen Food",
+    "emoji": "🥓",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "pack",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 56,
+    "name": "Chicken Nuggets",
+    "cat": "Frozen Food",
+    "emoji": "🧊",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "pack",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 57,
+    "name": "Bacon",
+    "cat": "Frozen Food",
+    "emoji": "🥓",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "pack",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 58,
+    "name": "Ham",
+    "cat": "Frozen Food",
+    "emoji": "🥓",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "pack",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 59,
+    "name": "Tuyô",
+    "cat": "Daing at Tuyô",
+    "emoji": "🐟",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "pack",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 60,
+    "name": "Daing na Bangus",
+    "cat": "Daing at Tuyô",
+    "emoji": "🐟",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "pcs",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 61,
+    "name": "Danggit",
+    "cat": "Daing at Tuyô",
+    "emoji": "🐟",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "pack",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 62,
+    "name": "Dilis",
+    "cat": "Daing at Tuyô",
+    "emoji": "🐟",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "pack",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 63,
+    "name": "Asukal",
+    "cat": "Grocery at Pangluto",
+    "emoji": "🍬",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "kg",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 64,
+    "name": "Asin",
+    "cat": "Grocery at Pangluto",
+    "emoji": "🧂",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "pack",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 65,
+    "name": "Noodles",
+    "cat": "Grocery at Pangluto",
+    "emoji": "🍜",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "pack",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 66,
+    "name": "Sardinas",
+    "cat": "Grocery at Pangluto",
+    "emoji": "🥫",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "pcs",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 67,
+    "name": "Corned Beef",
+    "cat": "Grocery at Pangluto",
+    "emoji": "🥫",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "pcs",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 68,
+    "name": "Suka",
+    "cat": "Grocery at Pangluto",
+    "emoji": "🫙",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "bottle",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 69,
+    "name": "Patis",
+    "cat": "Grocery at Pangluto",
+    "emoji": "🫙",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "bottle",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 70,
+    "name": "Sinigang Mix",
+    "cat": "Grocery at Pangluto",
+    "emoji": "🧂",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "pack",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 71,
+    "name": "Paminta",
+    "cat": "Grocery at Pangluto",
+    "emoji": "🧂",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "pack",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 72,
+    "name": "Kape",
+    "cat": "Grocery at Pangluto",
+    "emoji": "☕",
+    "desc": "Idagdag ang aktuwal na selling option at presyo sa Admin bago i-activate.",
+    "tag": "Hindi pa available",
+    "stock": 0,
+    "unit": "custom",
+    "stockUnit": "pack",
+    "lowStockThreshold": 5,
+    "opts": [],
+    "active": false
+  },
+  {
+    "id": 73,
+    "name": "Talbos ng Kamote",
+    "cat": "Talbos at Dahon",
+    "emoji": "🍃",
+    "desc": "Fresh talbos ng kamote. Available per tali.",
+    "tag": "Available",
+    "stock": 10,
+    "unit": "custom",
+    "stockUnit": "tali",
+    "lowStockThreshold": 2,
+    "opts": [
+      [
+        "1 tali",
+        15
+      ]
+    ],
+    "active": true
+  },
+  {
+    "id": 74,
+    "name": "Dahon ng Sili",
+    "cat": "Talbos at Dahon",
+    "emoji": "🌿",
+    "desc": "Fresh dahon ng sili. Available per tali.",
+    "tag": "Available",
+    "stock": 10,
+    "unit": "custom",
+    "stockUnit": "tali",
+    "lowStockThreshold": 2,
+    "opts": [
+      [
+        "1 tali",
+        15
+      ]
+    ],
+    "active": true
+  },
+  {
+    "id": 75,
+    "name": "Malunggay",
+    "cat": "Talbos at Dahon",
+    "emoji": "🍃",
+    "desc": "Fresh malunggay. Available per tali.",
+    "tag": "Available",
+    "stock": 10,
+    "unit": "custom",
+    "stockUnit": "tali",
+    "lowStockThreshold": 2,
+    "opts": [
+      [
+        "1 tali",
+        15
+      ]
+    ],
+    "active": true
+  },
+  {
+    "id": 76,
+    "name": "Alugbati",
+    "cat": "Talbos at Dahon",
+    "emoji": "🌿",
+    "desc": "Fresh alugbati. Available per tali.",
+    "tag": "Available",
+    "stock": 10,
+    "unit": "custom",
+    "stockUnit": "tali",
+    "lowStockThreshold": 2,
+    "opts": [
+      [
+        "1 tali",
+        15
+      ]
+    ],
+    "active": true
+  }
+]

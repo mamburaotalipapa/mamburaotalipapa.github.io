@@ -1,0 +1,17 @@
+# Never commit backend secrets, credentials, or private business records
+.env
+**/.env
+**/node_modules/
+**/firebase-service-account*.json
+**/*service-account*.json
+backend/data/*
+!backend/data/products.json
+!backend/data/categories.json
+backend/data/orders.json
+backend/data/customer-accounts.json
+backend/data/customer-sessions.json
+backend/data/inventory-movements.json
+backend/data/store-settings.json
+backend/data/riders.json
+backend/data/promotions.json
+backend/data/reviews.json
