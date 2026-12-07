@@ -1,0 +1,33 @@
+KAREN'S FRESHPALENGKE — v7.6 FIRESTORE ORDER LIFECYCLE
+
+Base: v7.5 Firestore Inventory & Orders
+Firebase project: mamburaotalipapa
+
+WHAT CHANGED
+- Order list and individual order reads now use Firestore.
+- Customer order history and public order tracking read from Firestore.
+- Customer cancellation updates the Firestore order and restores stock in one Firestore transaction.
+- Admin order status changes update the order, stock restoration/re-reservation, and inventory movement ledger in one transaction.
+- Payment status, rider assignment, and editable order details now save to Firestore transactionally.
+- Order XLSX report and best-seller calculations read Firestore data.
+- Public catalog API now reports its storage source when Firestore collections are populated.
+- Existing JSON files remain as local backup/mirror data; order lifecycle writes are no longer JSON-only.
+- Health endpoint now reports v7.6.
+
+IMPORTANT
+- Do NOT run the JSON-to-Firestore migration again. Existing Firestore data is retained.
+- Keep backend/.env and keep firebase-service-account.json outside this project at E:\FreshPalengke-Secrets\firebase-service-account.json.
+- The service-account JSON is intentionally not included in this ZIP.
+- This is still a local development build. Admin authorization is not production-secure yet; do not expose it publicly.
+- Existing orders migrated before stock deductions may not contain stockDeductions. Such old orders can change status, but cannot restore stock automatically unless their deduction details exist.
+
+INSTALL / RUN
+1. Extract this ZIP into a new folder; keep v7.5 untouched.
+2. Open CMD in the new backend folder.
+3. Run: npm install
+4. Run: npm run check
+5. Run: npm start
+6. Open http://localhost:3000/health and confirm version v7.6.
+7. Open http://localhost:3000/api/products and confirm storage is "firestore".
+
+No migration command is required.

@@ -1,0 +1,13 @@
+KAREN'S FRESHPALENGKE v8.1 — CUSTOMER TRACKING & DELIVERY
+
+Based on the tested v8.0 package. Existing payment, inventory, Firestore and admin delivery features are retained.
+
+Changes:
+- Customer order tracking now refreshes automatically every 15 seconds while the tracking window is open.
+- Customer-safe tracking response includes assigned rider name for Delivery orders (no rider phone number is exposed).
+- Tracking progress steps now differ for Delivery and Store Pickup, so pickup orders do not show an irrelevant Out for Delivery step.
+- Tracking shows the latest check time.
+- Backend health endpoint and package version report v8.1.
+- Existing admin controls for delivery status, rider assignment and estimated delivery remain in place.
+
+Testing performed in package build: JavaScript syntax checks and package integrity checks. Live Firestore/customer-device testing is still required before public deployment.

@@ -1,0 +1,16 @@
+FreshPalengke v7.6.1 - Isolated Firestore Lifecycle Test
+
+This patch release adds a safe integration test for Firestore order stock lifecycle.
+The test creates a uniquely named temporary product, temporary order, and inventory
+movement records in Firestore; verifies stock deduction 10 -> 8; cancels the temporary
+order; verifies restoration 8 -> 10 and both ledger entries; then removes only its own
+temporary documents. It does not modify existing catalog products, customer orders,
+or local JSON data.
+
+Run from backend folder:
+  npm install
+  npm run check
+  npm run firebase:test-lifecycle
+
+Keep FIREBASE_SERVICE_ACCOUNT_PATH pointed to the service-account JSON stored outside
+the project folder. Do not upload .env or the service-account JSON to GitHub.

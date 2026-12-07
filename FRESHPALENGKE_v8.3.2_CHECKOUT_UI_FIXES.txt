@@ -1,0 +1,9 @@
+Karen's FreshPalengke v8.3.2 – Checkout UI Fixes
+
+Changes:
+- Delivery address placeholder now uses the available space for a clearer, practical example (block/lot, sitio, purok and landmark). It no longer repeats that a house number is not required inside the input box.
+- Guest Checkout prompt is removed immediately after a successful customer login or registration in the open Account modal.
+- Guest checkout remains available to customers who are not logged in; checkout itself is unchanged.
+- No account, order, payment, inventory, Firebase or delivery data migrations.
+
+Base: v8.3.1.

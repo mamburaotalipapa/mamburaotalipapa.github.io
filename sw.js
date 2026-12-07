@@ -1,5 +1,5 @@
 // FreshPalengke v3 — network-first app shell, never cache live API data.
-const CACHE_NAME = 'freshpalengke-v6';
+const CACHE_NAME = 'freshpalengke-v8.4.1';
 const CACHE_PREFIX = 'freshpalengke-shell-';
 const APP_SHELL = [
   './', './index.html', './manifest.webmanifest', './backend/data/products.json', './backend/data/categories.json',

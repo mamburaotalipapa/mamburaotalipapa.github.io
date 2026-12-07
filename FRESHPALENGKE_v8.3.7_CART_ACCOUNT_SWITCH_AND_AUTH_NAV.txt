@@ -1,0 +1,13 @@
+Karen’s FreshPalengke v8.3.7
+Account/Guest Bayong Isolation + Account Navigation
+
+Changes:
+- Separate local Bayong storage for Guest and each registered customer (keyed by normalized mobile number).
+- Switching Guest <-> Registered saves the current Bayong and restores the other identity’s Bayong.
+- Logging out no longer deletes the registered customer’s saved Bayong; Guest sees only the Guest Bayong.
+- Header shows an explicit Guest Customer / Registered Customer status label.
+- Guest header actions: Mag-register and Mag-login. Registered header actions: Aking Account and Mag-logout.
+- Header Mag-register/Mag-login buttons open the account modal and focus the relevant form.
+
+Base: v8.3.6_Account_Guest_Isolation_Location_Focus_Fix (based on confirmed v8.3.5).
+No Firestore records, orders, inventory, products, settings, or credentials were changed.

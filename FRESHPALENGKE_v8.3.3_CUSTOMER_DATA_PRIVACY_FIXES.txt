@@ -1,0 +1,12 @@
+Karen's FreshPalengke v8.3.3 – Customer Data Privacy & Local Address Improvements
+
+Changes:
+- Removed legacy device-wide guest saved-address cache that mixed information from different people using the same browser/device.
+- Guest saved addresses are now stored separately by normalized mobile number and are shown only after the same number is entered.
+- Registered customers' saved addresses remain in their own authenticated customer profile; they are no longer copied into shared guest storage.
+- Guest checkout no longer writes a guest customer's name/mobile into registered-account localStorage fields.
+- Clears legacy shared address cache and stale unauthenticated customer name/phone values on app load.
+- Delivery location instructions now use familiar local descriptions (e.g. beside the school, across from the barangay hall, near a known store). Barangay remains a separate required selection.
+- Saved-address form uses Barangay + Paglalarawan ng Lokasyon.
+
+No customer account records or order records are deleted from Firestore. Existing saved addresses in each registered customer's own profile are preserved.

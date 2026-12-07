@@ -1,0 +1,19 @@
+Karen's FreshPalengke v8.4.1 — Balanced Mobile Storefront
+
+Base: v8.3.9 Responsive Storefront Polish.
+
+Changes:
+- Rebalanced mobile hero, trust badges, search and sort controls to reduce excess vertical space.
+- Reordered mobile catalog flow: search, horizontally scrollable category chips, product-view tabs, heading, then products.
+- Kept category chips readable, touch-friendly and visibly highlighted when selected.
+- Standardized two-column mobile product cards, photo heights, text clamping, prices and action buttons.
+- Preserved desktop catalog structure and existing store functionality.
+- Updated application, backend health and service-worker cache versions to v8.4.1.
+
+Validation performed:
+- Frontend inline JavaScript syntax check.
+- Backend JavaScript syntax check.
+- ZIP integrity check.
+
+Not performed: live browser/device visual testing, live Firestore testing, or customer checkout testing.
+No live Firestore data or business records were changed.

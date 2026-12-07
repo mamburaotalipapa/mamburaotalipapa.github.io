@@ -1,0 +1,22 @@
+Karen's FreshPalengke v8.4.1 — Order & Inventory Integrity Fixes
+
+Based on v8.4.0.
+
+Changes:
+- Enforced explicit order status transitions. Pickup orders cannot enter Out for Delivery; delivery orders must pass through Ready for Pickup before Out for Delivery.
+- Cancellation/restoration and reopening/re-reservation are limited to defined lifecycle transitions. Orders missing required stock deduction records are blocked from stock-changing transitions instead of being marked restored without restoring stock.
+- Admin stock movements now update the current Firestore product and create the inventory movement ledger entry in one Firestore transaction. This prevents stale full-catalog writes from overwriting a concurrent checkout stock deduction.
+- Inventory movement requests accept a stable movement ID so a retried request can return the already committed movement rather than apply the adjustment twice.
+- Local JSON files remain recovery/export mirrors. A mirror write failure after a successful Firestore commit is logged and does not falsely report that the Firestore transaction failed.
+
+Validation performed:
+- Node syntax checks for server.js and firestore-data.js.
+- Frontend inline JavaScript syntax check.
+- ZIP integrity check.
+
+Not performed:
+- Live Firestore transaction tests (no live transaction was run).
+- Concurrent checkout / stock-adjustment test against the actual Firebase project.
+- Browser end-to-end order lifecycle test.
+
+No live Firestore data was changed during this update. Admin authentication remains disabled as previously requested; this remains a public-launch security risk.
