@@ -1,9 +1,0 @@
-Karen's FreshPalengke v7.8 – Dashboard & Order Improvements
-
-- Admin /api/orders response is sorted newest-first using the order timestamp, with safe handling for Firestore Timestamp values.
-- Browser order state, Orders list, search/filter results, Overview recent orders, and Delivery management use the same newest-first ordering.
-- Delivery management now also shows a separate Store Pickup orders list; pickup orders remain excluded from rider assignment and active deliveries.
-- Health endpoint and startup log identify v7.8.
-- No Firestore migration or data rewrite is performed by this update. Existing orders, products, inventory and credentials are preserved.
-
-Testing: run npm run check, npm start, then open /health and /api/orders. Verify the latest order appears first.
