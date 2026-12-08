@@ -1,0 +1,15 @@
+KAREN’S FRESHPALENGKE v9.0 — LOCAL-ONLY PACKAGE
+
+1. Install Node.js 18+ on your computer.
+2. Open backend/.env.example and make a copy named backend/.env.
+3. In backend/.env, set FIREBASE_SERVICE_ACCOUNT_PATH to the location of
+   your private Firebase service-account JSON file and set ADMIN_PASSWORD.
+4. Open START_LOCAL.bat (Windows) OR run these commands in backend/:
+      npm install
+      npm run check
+      npm start
+5. Visit http://localhost:3000/
+
+Do not run Firebase migration scripts unless specifically approved. Do not
+share backend/.env or the Firebase key. Keep all existing backend/data files
+and uploads/product-images intact.

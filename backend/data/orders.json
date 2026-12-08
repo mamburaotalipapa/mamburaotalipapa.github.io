@@ -1,0 +1,649 @@
+[
+  {
+    "id": "FP-17751123-DD15",
+    "customer": "Mervin Insigne",
+    "phone": "09045643212",
+    "type": "Store pickup",
+    "barangay": "",
+    "city": "",
+    "address": "Store pickup",
+    "items": "Magic Sarap 1 sachet, Mantika 1 small pouch",
+    "lineItems": [
+      {
+        "id": 11,
+        "name": "Magic Sarap",
+        "emoji": "🧂",
+        "option": "1 sachet",
+        "price": 7,
+        "qty": 1
+      },
+      {
+        "id": 10,
+        "name": "Mantika",
+        "emoji": "🫗",
+        "option": "1 small pouch",
+        "price": 25,
+        "qty": 1
+      }
+    ],
+    "subtotal": 32,
+    "deliveryFee": 0,
+    "voucherCode": "",
+    "discount": 0,
+    "total": 32,
+    "payment": "Cash on delivery / pickup",
+    "note": "",
+    "status": "New Order",
+    "paymentStatus": "Unpaid",
+    "time": "2026-12-08T08:15:51.123Z",
+    "updatedAt": "2026-12-08T08:15:51.123Z",
+    "statusHistory": [
+      {
+        "status": "New Order",
+        "at": "2026-12-08T08:15:51.123Z",
+        "note": "Natanggap ang order at naghihintay ng kumpirmasyon."
+      }
+    ],
+    "receiptReference": "",
+    "receiptReceivedAt": null,
+    "stockDeducted": true,
+    "stockRestored": false,
+    "stockDeductions": [
+      {
+        "productId": 11,
+        "productName": "Magic Sarap",
+        "quantity": 1,
+        "unit": "pcs",
+        "estimated": false,
+        "options": [
+          "1 sachet × 1"
+        ]
+      },
+      {
+        "productId": 10,
+        "productName": "Mantika",
+        "quantity": 1,
+        "unit": "pcs",
+        "estimated": false,
+        "options": [
+          "1 small pouch × 1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "FP-47270561-CDBA",
+    "customer": "Alvin INsigne",
+    "phone": "09045643212",
+    "type": "Delivery",
+    "barangay": "Barangay Payompon",
+    "city": "Mamburao",
+    "address": "30-A Capitol Road, Barangay Payompon, Mamburao",
+    "items": "Mantika 1 small pouch, Sibuyas 1 maliit na piraso, Kamatis 1 plastic pack (4–5 pcs)",
+    "lineItems": [
+      {
+        "id": 10,
+        "name": "Mantika",
+        "emoji": "🫗",
+        "option": "1 small pouch",
+        "price": 25,
+        "qty": 1
+      },
+      {
+        "id": 1,
+        "name": "Sibuyas",
+        "emoji": "🧅",
+        "option": "1 maliit na piraso",
+        "price": 5,
+        "qty": 1
+      },
+      {
+        "id": 2,
+        "name": "Kamatis",
+        "emoji": "🍅",
+        "option": "1 plastic pack (4–5 pcs)",
+        "price": 20,
+        "qty": 1
+      }
+    ],
+    "subtotal": 50,
+    "deliveryFee": 0,
+    "voucherCode": "",
+    "discount": 0,
+    "total": 50,
+    "payment": "GCash",
+    "note": "",
+    "status": "New Order",
+    "paymentStatus": "Pending Verification",
+    "time": "2026-12-07T12:41:10.561Z",
+    "updatedAt": "2026-12-07T12:41:10.561Z",
+    "statusHistory": [
+      {
+        "status": "New Order",
+        "at": "2026-12-07T12:41:10.561Z",
+        "note": "Natanggap ang order at naghihintay ng kumpirmasyon."
+      }
+    ],
+    "receiptReference": "2121212121",
+    "receiptReceivedAt": "2026-12-07T12:41:10.561Z",
+    "stockDeducted": true,
+    "stockRestored": false,
+    "stockDeductions": [
+      {
+        "productId": 10,
+        "productName": "Mantika",
+        "quantity": 1,
+        "unit": "pcs",
+        "estimated": false,
+        "options": [
+          "1 small pouch × 1"
+        ]
+      },
+      {
+        "productId": 1,
+        "productName": "Sibuyas",
+        "quantity": 0.028,
+        "unit": "kg",
+        "estimated": true,
+        "options": [
+          "1 maliit na piraso × 1"
+        ]
+      },
+      {
+        "productId": 2,
+        "productName": "Kamatis",
+        "quantity": 0.2,
+        "unit": "kg",
+        "estimated": true,
+        "options": [
+          "1 plastic pack (4–5 pcs) × 1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "FP-50771605-DE8D",
+    "customer": "Mervin INsigne",
+    "phone": "09057419487",
+    "customerId": "1e8d97bd-bddd-482d-98ee-6641603a1c99",
+    "type": "Delivery",
+    "barangay": "Barangay Payompon",
+    "city": "Mamburao",
+    "address": "Rizal st, Barangay Payompon, Mamburao",
+    "items": "Sibuyas 1 maliit na piraso",
+    "lineItems": [
+      {
+        "id": 1,
+        "name": "Sibuyas",
+        "emoji": "🧅",
+        "option": "1 maliit na piraso",
+        "price": 5,
+        "qty": 1
+      }
+    ],
+    "subtotal": 5,
+    "deliveryFee": 0,
+    "voucherCode": "",
+    "discount": 0,
+    "total": 5,
+    "payment": "Cash on delivery / pickup",
+    "note": "pakiingatan po",
+    "status": "Completed",
+    "paymentStatus": "Unpaid",
+    "time": "2026-12-07T13:39:31.605Z",
+    "updatedAt": "2026-12-07T13:40:56.163Z",
+    "statusHistory": [
+      {
+        "status": "New Order",
+        "at": "2026-12-07T13:39:31.605Z",
+        "note": "Natanggap ang order at naghihintay ng kumpirmasyon."
+      },
+      {
+        "status": "Preparing",
+        "at": "2026-12-07T13:40:18.729Z",
+        "note": "Inihahanda na ang order."
+      },
+      {
+        "status": "Ready for Pickup",
+        "at": "2026-12-07T13:40:42.777Z",
+        "note": "Handa na ang order para kunin o i-dispatch."
+      },
+      {
+        "status": "Out for Delivery",
+        "at": "2026-12-07T13:40:47.025Z",
+        "note": "Naipasa na sa rider ang order."
+      },
+      {
+        "status": "Completed",
+        "at": "2026-12-07T13:40:56.163Z",
+        "note": "Nakumpleto na ang order."
+      }
+    ],
+    "receiptReference": "",
+    "receiptReceivedAt": null,
+    "stockDeducted": true,
+    "stockRestored": false,
+    "stockDeductions": [
+      {
+        "productId": 1,
+        "productName": "Sibuyas",
+        "quantity": 0.028,
+        "unit": "kg",
+        "estimated": true,
+        "options": [
+          "1 maliit na piraso × 1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "FP-52041979-8659",
+    "customer": "Raven Jones",
+    "phone": "09057419487",
+    "customerId": "f0bc0932-c990-4bf0-aeda-92fa39bfe21d",
+    "type": "Delivery",
+    "barangay": "Barangay Payompon",
+    "city": "Mamburao",
+    "address": "30-A Capitol Road, Barangay Payompon, Mamburao",
+    "items": "Dinorado 1 kilo · retail, Jasmine Rice 1 kilo · retail",
+    "lineItems": [
+      {
+        "id": 13,
+        "name": "Dinorado",
+        "emoji": "🍚",
+        "option": "1 kilo · retail",
+        "price": 65,
+        "qty": 1
+      },
+      {
+        "id": 14,
+        "name": "Jasmine Rice",
+        "emoji": "🍚",
+        "option": "1 kilo · retail",
+        "price": 70,
+        "qty": 1
+      }
+    ],
+    "subtotal": 135,
+    "deliveryFee": 0,
+    "voucherCode": "",
+    "discount": 0,
+    "total": 135,
+    "payment": "Cash on delivery / pickup",
+    "note": "",
+    "status": "Out for Delivery",
+    "paymentStatus": "Unpaid",
+    "time": "2026-12-07T14:00:41.979Z",
+    "updatedAt": "2026-12-07T14:01:23.494Z",
+    "statusHistory": [
+      {
+        "status": "New Order",
+        "at": "2026-12-07T14:00:41.979Z",
+        "note": "Natanggap ang order at naghihintay ng kumpirmasyon."
+      },
+      {
+        "status": "Preparing",
+        "at": "2026-12-07T14:01:03.216Z",
+        "note": "Inihahanda na ang order."
+      },
+      {
+        "status": "Out for Delivery",
+        "at": "2026-12-07T14:01:23.494Z",
+        "note": "Naipasa na sa rider ang order."
+      }
+    ],
+    "receiptReference": "",
+    "receiptReceivedAt": null,
+    "stockDeducted": true,
+    "stockRestored": false,
+    "stockDeductions": [
+      {
+        "productId": 13,
+        "productName": "Dinorado",
+        "quantity": 1,
+        "unit": "kg",
+        "estimated": false,
+        "options": [
+          "1 kilo · retail × 1"
+        ]
+      },
+      {
+        "productId": 14,
+        "productName": "Jasmine Rice",
+        "quantity": 1,
+        "unit": "kg",
+        "estimated": false,
+        "options": [
+          "1 kilo · retail × 1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "FP-52132463-3BC4",
+    "customer": "Raven Jones",
+    "phone": "09057419487",
+    "customerId": "f0bc0932-c990-4bf0-aeda-92fa39bfe21d",
+    "type": "Delivery",
+    "barangay": "Barangay Payompon",
+    "city": "Mamburao",
+    "address": "30-A Capitol Road, Barangay Payompon, Mamburao",
+    "items": "Mantika 1 small pouch, Magic Sarap 1 sachet, Jasmine Rice 1 kilo · retail",
+    "lineItems": [
+      {
+        "id": 10,
+        "name": "Mantika",
+        "emoji": "🫗",
+        "option": "1 small pouch",
+        "price": 25,
+        "qty": 1
+      },
+      {
+        "id": 11,
+        "name": "Magic Sarap",
+        "emoji": "🧂",
+        "option": "1 sachet",
+        "price": 7,
+        "qty": 1
+      },
+      {
+        "id": 14,
+        "name": "Jasmine Rice",
+        "emoji": "🍚",
+        "option": "1 kilo · retail",
+        "price": 70,
+        "qty": 1
+      }
+    ],
+    "subtotal": 102,
+    "deliveryFee": 0,
+    "voucherCode": "",
+    "discount": 0,
+    "total": 102,
+    "payment": "Cash on delivery / pickup",
+    "note": "",
+    "status": "New Order",
+    "paymentStatus": "Unpaid",
+    "time": "2026-12-07T14:02:12.463Z",
+    "updatedAt": "2026-12-07T14:02:12.463Z",
+    "statusHistory": [
+      {
+        "status": "New Order",
+        "at": "2026-12-07T14:02:12.463Z",
+        "note": "Natanggap ang order at naghihintay ng kumpirmasyon."
+      }
+    ],
+    "receiptReference": "",
+    "receiptReceivedAt": null,
+    "stockDeducted": true,
+    "stockRestored": false,
+    "stockDeductions": [
+      {
+        "productId": 10,
+        "productName": "Mantika",
+        "quantity": 1,
+        "unit": "pcs",
+        "estimated": false,
+        "options": [
+          "1 small pouch × 1"
+        ]
+      },
+      {
+        "productId": 11,
+        "productName": "Magic Sarap",
+        "quantity": 1,
+        "unit": "pcs",
+        "estimated": false,
+        "options": [
+          "1 sachet × 1"
+        ]
+      },
+      {
+        "productId": 14,
+        "productName": "Jasmine Rice",
+        "quantity": 1,
+        "unit": "kg",
+        "estimated": false,
+        "options": [
+          "1 kilo · retail × 1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "FP-52152333-82EB",
+    "customer": "Raven Jones",
+    "phone": "09057419487",
+    "customerId": "f0bc0932-c990-4bf0-aeda-92fa39bfe21d",
+    "type": "Delivery",
+    "barangay": "Barangay Payompon",
+    "city": "Mamburao",
+    "address": "30-A Capitol Road, Barangay Payompon, Mamburao",
+    "items": "Magic Sarap 1 sachet, Mantika 1 small pouch",
+    "lineItems": [
+      {
+        "id": 11,
+        "name": "Magic Sarap",
+        "emoji": "🧂",
+        "option": "1 sachet",
+        "price": 7,
+        "qty": 1
+      },
+      {
+        "id": 10,
+        "name": "Mantika",
+        "emoji": "🫗",
+        "option": "1 small pouch",
+        "price": 25,
+        "qty": 1
+      }
+    ],
+    "subtotal": 32,
+    "deliveryFee": 0,
+    "voucherCode": "",
+    "discount": 0,
+    "total": 32,
+    "payment": "GCash",
+    "note": "",
+    "status": "New Order",
+    "paymentStatus": "Pending Verification",
+    "time": "2026-12-07T14:02:32.333Z",
+    "updatedAt": "2026-12-07T14:02:32.333Z",
+    "statusHistory": [
+      {
+        "status": "New Order",
+        "at": "2026-12-07T14:02:32.333Z",
+        "note": "Natanggap ang order at naghihintay ng kumpirmasyon."
+      }
+    ],
+    "receiptReference": "1111111",
+    "receiptReceivedAt": "2026-12-07T14:02:32.333Z",
+    "stockDeducted": true,
+    "stockRestored": false,
+    "stockDeductions": [
+      {
+        "productId": 11,
+        "productName": "Magic Sarap",
+        "quantity": 1,
+        "unit": "pcs",
+        "estimated": false,
+        "options": [
+          "1 sachet × 1"
+        ]
+      },
+      {
+        "productId": 10,
+        "productName": "Mantika",
+        "quantity": 1,
+        "unit": "pcs",
+        "estimated": false,
+        "options": [
+          "1 small pouch × 1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "FP-53378082-9B36",
+    "customer": "Maria Clara",
+    "phone": "09045643212",
+    "type": "Delivery",
+    "barangay": "Barangay Payompon",
+    "city": "Mamburao",
+    "address": "30-A Capitol Road, Barangay Payompon, Mamburao",
+    "items": "Kamatis 1 plastic pack (4–5 pcs), Kangkong 1 tali",
+    "lineItems": [
+      {
+        "id": 2,
+        "name": "Kamatis",
+        "emoji": "🍅",
+        "option": "1 plastic pack (4–5 pcs)",
+        "price": 20,
+        "qty": 1
+      },
+      {
+        "id": 18,
+        "name": "Kangkong",
+        "emoji": "🌿",
+        "option": "1 tali",
+        "price": 15,
+        "qty": 1
+      }
+    ],
+    "subtotal": 35,
+    "deliveryFee": 0,
+    "voucherCode": "",
+    "discount": 0,
+    "total": 35,
+    "payment": "Cash on delivery / pickup",
+    "note": "",
+    "status": "Preparing",
+    "paymentStatus": "Unpaid",
+    "time": "2026-12-07T14:22:58.082Z",
+    "updatedAt": "2026-12-07T14:23:26.293Z",
+    "statusHistory": [
+      {
+        "status": "New Order",
+        "at": "2026-12-07T14:22:58.082Z",
+        "note": "Natanggap ang order at naghihintay ng kumpirmasyon."
+      },
+      {
+        "status": "Preparing",
+        "at": "2026-12-07T14:23:26.293Z",
+        "note": "Inihahanda na ang order."
+      }
+    ],
+    "receiptReference": "",
+    "receiptReceivedAt": null,
+    "stockDeducted": true,
+    "stockRestored": false,
+    "stockDeductions": [
+      {
+        "productId": 2,
+        "productName": "Kamatis",
+        "quantity": 0.2,
+        "unit": "kg",
+        "estimated": true,
+        "options": [
+          "1 plastic pack (4–5 pcs) × 1"
+        ]
+      },
+      {
+        "productId": 18,
+        "productName": "Kangkong",
+        "quantity": 1,
+        "unit": "tali",
+        "estimated": false,
+        "options": [
+          "1 tali × 1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "FP-53496882-22AB",
+    "customer": "Barba Mo",
+    "phone": "09045643212",
+    "type": "Delivery",
+    "barangay": "Barangay Payompon",
+    "city": "Mamburao",
+    "address": "30-A Capitol Road, Barangay Payompon, Mamburao",
+    "items": "Kamatis 1 plastic pack (4–5 pcs), Kangkong 1 tali",
+    "lineItems": [
+      {
+        "id": 2,
+        "name": "Kamatis",
+        "emoji": "🍅",
+        "option": "1 plastic pack (4–5 pcs)",
+        "price": 20,
+        "qty": 1
+      },
+      {
+        "id": 18,
+        "name": "Kangkong",
+        "emoji": "🌿",
+        "option": "1 tali",
+        "price": 15,
+        "qty": 1
+      }
+    ],
+    "subtotal": 35,
+    "deliveryFee": 0,
+    "voucherCode": "",
+    "discount": 0,
+    "total": 35,
+    "payment": "Cash on delivery / pickup",
+    "note": "",
+    "status": "Out for Delivery",
+    "paymentStatus": "Unpaid",
+    "time": "2026-12-07T14:24:56.882Z",
+    "updatedAt": "2026-12-07T14:25:34.570Z",
+    "statusHistory": [
+      {
+        "status": "New Order",
+        "at": "2026-12-07T14:24:56.882Z",
+        "note": "Natanggap ang order at naghihintay ng kumpirmasyon."
+      },
+      {
+        "status": "Preparing",
+        "at": "2026-12-07T14:25:30.544Z",
+        "note": "Inihahanda na ang order."
+      },
+      {
+        "status": "Out for Delivery",
+        "at": "2026-12-07T14:25:34.570Z",
+        "note": "Naipasa na sa rider ang order."
+      }
+    ],
+    "receiptReference": "",
+    "receiptReceivedAt": null,
+    "stockDeducted": true,
+    "stockRestored": false,
+    "stockDeductions": [
+      {
+        "productId": 2,
+        "productName": "Kamatis",
+        "quantity": 0.2,
+        "unit": "kg",
+        "estimated": true,
+        "options": [
+          "1 plastic pack (4–5 pcs) × 1"
+        ]
+      },
+      {
+        "productId": 18,
+        "productName": "Kangkong",
+        "quantity": 1,
+        "unit": "tali",
+        "estimated": false,
+        "options": [
+          "1 tali × 1"
+        ]
+      }
+    ],
+    "weightAdjustmentAmount": 0,
+    "weightAdjustmentNote": "",
+    "statusNote": "",
+    "estimatedDelivery": "25–40 mins"
+  }
+]

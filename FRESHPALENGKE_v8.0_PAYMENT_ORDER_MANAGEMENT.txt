@@ -1,0 +1,25 @@
+KAREN'S FRESHPALENGKE v8.0 — PAYMENT & ORDER MANAGEMENT
+
+Base: v7.9 Order Status & Delivery Management.
+
+Changes:
+- Payment status updates now append an immutable-style paymentHistory entry (from, to, timestamp, source) in the same Firestore order transaction.
+- Payment transitions are guarded: electronic payments start at Pending Verification; COD starts at Unpaid; Paid cannot be toggled back to Unpaid/Pending. Refund is a separate terminal payment transition.
+- Cancelled orders cannot be marked Paid; Refunded orders must retain Refunded payment status.
+- Admin order details show payment verification time and payment activity history.
+- Paid orders show a verified state rather than a misleading toggle back to unpaid.
+- Health endpoint reports v8.0.
+
+Preserved:
+- Existing Firestore collections and records; no migration or destructive cleanup.
+- Existing checkout, inventory deduction/restoration, delivery/pickup queue and order sorting behavior.
+- backend/.env included; service-account JSON remains external at E:/FreshPalengke-Secrets/firebase-service-account.json.
+
+Testing:
+1) npm install
+2) npm run check
+3) npm run firebase:test-lifecycle (uses temporary test docs and cleans them up)
+4) npm start
+5) Open http://localhost:3000/health
+
+Important: This release does not add authentication. The current admin gate remains disabled per the existing project setup. Do not expose the backend publicly until admin authentication and deployment security are addressed.

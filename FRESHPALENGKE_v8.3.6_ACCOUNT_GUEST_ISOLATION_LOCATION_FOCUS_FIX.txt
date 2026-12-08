@@ -1,0 +1,24 @@
+Karen's FreshPalengke v8.3.6 — Account / Guest Isolation & Checkout Focus Fix
+
+Base: Karens_FreshPalengke_v8.3.5_Guest_Saved_Address_Fixes
+
+Changes:
+1. When a registered customer logs out, clear the current Bayong, checkout draft, voucher state and pending checkout request from the browser session. This prevents the previous account's products and personal details from appearing in Guest checkout.
+2. When a customer registers or logs in, clear any previous Guest Bayong and checkout draft before switching to the account identity. This prevents one shopper's cart/details from carrying into another identity.
+3. Fix the Guest phone-field blur behavior. Previously, leaving the phone input rebuilt the entire checkout drawer to refresh saved addresses; this could reset focus and scroll position when the customer tapped the Paglalarawan ng Lokasyon field. The update refreshes only the saved-address section without rebuilding the form.
+4. Increment the service-worker cache name and backend package/health version to v8.3.6.
+
+Preserved:
+- Firestore data, products, orders, inventory, customer records and settings.
+- Existing customer account and guest checkout APIs.
+- Guest saved-address behavior and registered account saved addresses.
+- Payment, delivery fee, inventory and order processing logic.
+- Existing Firebase project/configuration and backend .env.
+
+Testing performed:
+- Inline frontend JavaScript syntax check.
+- Backend server.js and firestore-data.js syntax checks.
+- ZIP integrity check.
+
+Not performed:
+- Live Firebase checkout test. This package does not change live Firestore data.

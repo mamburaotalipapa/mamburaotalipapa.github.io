@@ -1,0 +1,7 @@
+FreshPalengke v9.0.4 – Store Settings Integration Fix
+
+- Public settings endpoint now returns safe public store profile fields (storeName, description, contactNumber, address, operatingHours, acceptOrders).
+- Homepage now loads public store settings on startup and applies the saved store name to the header, page title, footer, and purchase activity label.
+- Saving the store profile refreshes and applies the public settings immediately.
+- Store Settings navigation moved near the top of the Admin sidebar so it is immediately visible; desktop sidebar retains independent scrolling.
+- Existing Firestore document and data structure retained. No migration or database deletion performed.

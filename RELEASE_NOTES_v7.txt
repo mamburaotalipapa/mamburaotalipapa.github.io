@@ -1,0 +1,10 @@
+Karen's FreshPalengke v7 — Firebase Migration Preparation
+
+- Created from the v6 Complete Project; v6 remains unchanged.
+- Added Firebase Admin SDK server bootstrap and environment-based service-account loading.
+- Added Firestore migration script with dry-run default and explicit --apply write mode.
+- Added one-time admin custom-claim bootstrap script.
+- Added proposed Firestore security rules draft; not deployed.
+- Preserved all existing v6 frontend, backend, JSON data, uploaded product images, and store assets.
+
+This is the migration preparation milestone. Live Firebase auth/database cutover is not yet enabled.

@@ -1,0 +1,10 @@
+Karen’s FreshPalengke v9.0.8 – Dedicated Pickup Orders
+
+- Added a separate Pickup Orders item in the Admin Dashboard navigation.
+- Pickup Orders now has its own page, counters, active orders list, and history list.
+- Completed, cancelled, and refunded pickup orders remain visible in Pickup Order History instead of appearing only in a generic delivery archive.
+- Added a pending pickup count badge.
+- Delivery management remains focused on delivery orders and rider assignment.
+- No Firestore schema, customer/order records, products, inventory, payment rules, or store settings were intentionally changed.
+
+Validation: JavaScript syntax and ZIP integrity checked. Live Firestore/browser testing not performed.

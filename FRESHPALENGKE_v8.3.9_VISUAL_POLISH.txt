@@ -1,0 +1,16 @@
+Karen's FreshPalengke v8.3.9 — Visual Polish
+
+Based on v8.3.8. This update focuses on the storefront presentation and responsive customer navigation.
+
+Changes:
+- Rebuilt header layout using explicit responsive grid areas so the Karen's FreshPalengke brand/logo, navigation, Bayong, and account status occupy separate rows/areas without overlap.
+- Kept account status in plain Filipino: customers can see they are shopping as a guest and that an account is not required to place an order.
+- Made account action buttons clearer and easier to tap.
+- Improved product card image area, consistent product name/description alignment, and Add-to-Bayong tap target sizes.
+- Improved mobile navigation overflow behavior, search focus feedback, and small-screen product card spacing.
+- Improved spacing and input/button touch targets in the customer account modal.
+- Bumped backend version and service-worker cache name to v8.3.9.
+
+No database schema, Firestore records, order data, inventory, product data, payment rules, or checkout business logic were intentionally changed.
+
+Validation: JavaScript syntax and ZIP integrity checks are performed at packaging. Visual appearance still needs confirmation on the user's actual phone/browser.

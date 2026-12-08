@@ -1,0 +1,11 @@
+Karen’s FreshPalengke v8.3.4
+Guest Status, Address Wording & Checkout Convenience
+
+- The Aking Account navigation now clearly displays Guest or Registered status.
+- Delivery location example now includes a street and practical directions (e.g. Rizal Street, katabi ng paaralan, tapat ng barangay hall).
+- Removed landmark wording from the optional Bilin field; location details belong in Paglalarawan ng Lokasyon.
+- Delivery address validation no longer requires a house/lot/block number. It accepts street, sitio, purok, or landmark/location descriptions and uses the requested warning: “Kailangan detalye gaya ng street, sitio, purok o landmark.”
+- After a guest order, the checkout mobile number is remembered locally as the last order lookup number. Aking Account pre-fills it for order history/receipt lookup on the same device. This is only a convenience for the guest’s own device; it does not create or log in to a registered account.
+- Existing guest/registered privacy separation, Firestore customer profiles, saved addresses, and order records are preserved.
+
+Configuration: backend .env retained. Firebase service-account JSON is not included.

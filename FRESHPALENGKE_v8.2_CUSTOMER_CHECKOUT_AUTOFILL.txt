@@ -1,0 +1,13 @@
+KAREN'S FRESHPALENGKE v8.2 — CUSTOMER CHECKOUT AUTOFILL
+
+Based on the user-tested v8.1 package. Existing customer tracking, delivery management, payments, inventory, Firestore and admin features are retained.
+
+Changes:
+- When a registered customer is logged in, their account name and mobile number are applied automatically at checkout.
+- The most recently saved account delivery address is prefilled when the current checkout has no address entered.
+- Existing checkout-entered address details are never overwritten by the autofill step.
+- Guest checkout remains available and unchanged.
+- Saved address/profile retrieval uses the authenticated customer profile endpoint; if the profile cannot be reached, checkout still uses the locally stored account name and phone.
+- Backend health endpoint and package version report v8.2.
+
+Testing performed in package build: JavaScript syntax checks, backend syntax checks, and ZIP integrity checks. Live customer account + Firestore checkout testing is required before public deployment.

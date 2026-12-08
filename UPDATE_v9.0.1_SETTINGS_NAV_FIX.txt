@@ -1,0 +1,9 @@
+FreshPalengke v9.0.1 – Store Settings & Desktop Navigation Fix
+
+1. Store profile save now preserves existing settings fields, writes to Firestore, reads the document back for verification, and reports a clear success/error state.
+2. The settings form shows whether values were loaded and saved to the shared store database.
+3. The desktop “Mamili” navigation no longer races the browser's native anchor jump against showMode() scrolling to the top. It now scrolls directly to the catalog section with an offset for the sticky promotional strip and header.
+4. Added catalog scroll margin to prevent the category area from being hidden beneath sticky navigation.
+
+Checks performed: backend JavaScript syntax, inline frontend JavaScript syntax, ZIP integrity.
+Not yet performed: live Firebase write/read test or full browser interaction test. Those require running the project with the user's local Firebase credentials.

@@ -1,0 +1,44 @@
+KAREN'S FRESHPALENGKE v7 — FIREBASE MIGRATION PREPARATION
+
+SOURCE
+This project is cloned from the v6 Complete Project. v6 remains unchanged.
+
+AUDITED v6 DATA (source JSON files)
+- Products: 76
+- Categories: 11
+- Orders: 12
+- Reviews: 0
+- Inventory movements: 3
+- Customer accounts: 0
+- Riders: 0
+- Promotions: 0
+- Store settings: 1 settings document
+
+TARGET COLLECTIONS
+products, categories, orders, reviews, inventoryMovements, customers, riders, promotions, storeSettings.
+The JSON files remain in backend/data as a preserved source/rollback copy. The migration script defaults to dry-run.
+
+AUTHENTICATION DESIGN
+- Customers continue to be able to browse and checkout as guests. Firebase Anonymous Auth can provide a guest identity; it must not force registration.
+- Registered customer accounts must be migrated deliberately; v6 currently has zero account records. Password hashes from the old system must not be copied as Firebase passwords. Account recovery / re-registration must be designed separately.
+- Admin signs in with Firebase Authentication. A server-side Firebase Admin SDK assigns the admin custom claim to the exact owner UID. Never allow a browser client to grant itself admin.
+- Node backend verifies Firebase ID tokens and checks the admin claim before privileged operations. Order tracking remains server-mediated and ownership/tracking-token checked.
+
+SECURITY
+firestore.rules.draft is a proposed starting point only. It has NOT been deployed. Do not publish these rules until the final data model and all app/backend reads and writes have been tested in Firebase Emulator. Orders and customer records are denied direct client access.
+
+REQUIRED OWNER CONFIGURATION BEFORE LIVE CONNECTION
+1. Firebase project ID and Web App config (public web config only).
+2. Owner's Firebase Authentication UID after creating/signing into the admin account.
+3. Server-side service-account JSON stored outside the public project directory; configure FIREBASE_SERVICE_ACCOUNT_PATH and FIREBASE_PROJECT_ID. Never place the service-account key in GitHub or this ZIP.
+
+MIGRATION
+1. Back up v6 ZIP and backend/data.
+2. Configure service account on a trusted local machine/server.
+3. Run: npm run firebase:migrate:dry-run
+4. Verify counts and destination project.
+5. Only then run: npm run firebase:migrate -- --apply
+6. Compare source/destination counts and test reads/writes before switching traffic.
+
+IMPORTANT
+This is a preparation milestone, not a completed live Firebase cutover. The current v6 server routes still use JSON and admin access is intentionally open. Do not deploy v7 publicly as secure until the backend route middleware and frontend Firebase sign-in integration are completed and tested. Firestore Rules have not been changed in the live Firebase project.

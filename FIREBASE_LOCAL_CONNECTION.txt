@@ -1,0 +1,22 @@
+FRESHPALENGKE v9.0 — LOCAL WEBSITE, EXISTING FIRESTORE
+
+The app is designed to run its website and Node.js backend locally while
+using the existing Firestore project mamburaotalipapa as its database.
+The backend is already wired to Firebase Admin SDK in:
+- backend/firebase-admin-init.js
+- backend/firestore-data.js
+
+To activate the connection on a computer, configure backend/.env with the
+project ID and path to a valid private service-account JSON key, then start
+the backend. Visit http://localhost:3000/health. It must report
+firestore=connected.
+
+firebase-config.js is intentionally null because this app uses the backend as
+a same-origin server proxy; no browser Firebase configuration is required.
+
+Security: any service-account key previously uploaded/shared during support
+must be revoked and replaced. Generate a fresh key in Google Cloud IAM for the
+existing project, store it outside this folder, and never share it in chat.
+No key is bundled in this ZIP.
+
+No Firestore migration is performed by this package.

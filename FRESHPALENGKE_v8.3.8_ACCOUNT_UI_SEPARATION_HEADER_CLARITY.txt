@@ -1,0 +1,9 @@
+Karen's FreshPalengke v8.3.8
+
+Changes from v8.3.7:
+- Login and registration now open as separate screens; each screen links to the other.
+- Guest checkout is explained in plain Filipino, without the technical label Guest Customer.
+- Header account status/actions moved to a separate row below the main navigation to avoid crowding and covering the store logo.
+- Registered status says “Naka-login ka bilang [pangalan]”. Guest status says “Nagpapatuloy ka bilang Bisita (walang account)”.
+
+No database schema, live Firestore records, orders, inventory, products, settings, or credentials were changed.

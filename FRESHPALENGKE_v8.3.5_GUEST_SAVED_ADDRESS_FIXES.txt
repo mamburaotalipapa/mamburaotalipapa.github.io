@@ -1,0 +1,10 @@
+Karen's FreshPalengke v8.3.5 - Guest Saved Address Fixes
+
+Changes:
+1. Guest saved addresses remain stored on the same device, scoped to the guest mobile number.
+2. After a successful guest order, only the mobile number is retained in checkout so the matching saved-address choices appear on the next purchase. Name and delivery address are not automatically filled; the guest must tap a saved address to use it.
+3. Registered customers no longer see the guest "Save Address" button. Their saved addresses remain managed through their registered account profile and can still be selected at checkout.
+4. Address validation now scrolls the checkout drawer to and focuses the exact field that needs attention.
+5. Existing customer orders, Firestore data, account profiles, inventory, and configuration are preserved.
+
+Validation performed: JavaScript syntax checks and ZIP integrity check. Browser/Firestore end-to-end testing is still required.

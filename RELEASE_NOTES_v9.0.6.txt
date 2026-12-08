@@ -1,0 +1,13 @@
+Karen's FreshPalengke v9.0.6 – Separate Pickup and Delivery Status Flows
+
+Changes:
+- Pickup orders: New Order → Preparing → Ready for Pickup → Completed.
+- Delivery orders: New Order → Preparing → Out for Delivery → Completed.
+- Admin status selector and Edit Order status selector now show only the statuses relevant to the order's fulfillment method.
+- Customer order tracking now displays the correct separate progress steps for Pickup and Delivery.
+- Backend Firestore transition validation now enforces the separate flows.
+- Existing Delivery orders already marked Ready for Pickup remain dispatchable to Out for Delivery for compatibility. New Delivery orders cannot be set to Ready for Pickup.
+- COD/GCash payment status remains separate and is not automatically marked Paid when an order is dispatched or completed.
+- No catalog, inventory, customer, order, or store settings data was intentionally modified.
+
+Validation performed: JavaScript syntax checks and ZIP integrity checks. No live Firestore/browser test was performed.

@@ -1,0 +1,29 @@
+KAREN'S FRESHPALENGKE v9.0 — PRODUCTION HARDENING CANDIDATE
+
+Base: v8.4.1 Order & Inventory Integrity. Existing storefront, catalog, customer,
+checkout, payment, order and inventory features are retained.
+
+Implemented in this candidate:
+- Restored real server-side Admin authentication.
+- Admin password is read only from backend environment variable ADMIN_PASSWORD.
+- Admin session uses an HttpOnly, SameSite=Strict cookie; no admin token is stored
+  in browser localStorage or exposed to frontend JavaScript.
+- 12-hour sliding idle session expiry; sessions are invalidated on server restart.
+- Timing-safe password comparison and per-IP login throttling (5 failed attempts
+  trigger a 15-minute block).
+- All existing requireAdmin-protected API routes now enforce the session.
+- Admin UI displays a login gate and explicit logout control.
+- Service worker cache namespace and application version advanced to v9.0.
+
+REQUIRED BEFORE ADMIN LOGIN / DEPLOYMENT:
+1. Set ADMIN_PASSWORD in the backend host environment (or backend/.env for local
+   development) to a unique password of at least 12 characters.
+2. Use HTTPS in production. The session cookie is marked Secure when NODE_ENV is
+   production or the request is served through HTTPS.
+3. Do not publish backend/.env, Firebase service-account JSON, or secrets to GitHub.
+4. Review and deploy Firestore security rules separately; this package does not
+   deploy rules to the Firebase project.
+
+Validation performed for this package is listed in the accompanying release report.
+Live Firebase, production-host, and real-device testing are not claimed unless
+separately recorded as completed.

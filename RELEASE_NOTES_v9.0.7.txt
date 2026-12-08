@@ -1,0 +1,18 @@
+Karen’s FreshPalengke v9.0.7 – Checkout Clarity & Account Validation
+
+Changes from v9.0.6:
+- Checkout now clearly separates fulfillment choice (Delivery / Store Pickup) from payment choice (Cash / GCash / configured Bank Transfer).
+- Cash payment wording changes based on fulfillment: Cash on Delivery for Delivery, Cash at Store for Store Pickup.
+- Delivery address fields and delivery fee remain conditional on Delivery; Store Pickup does not incur delivery fee.
+- Duplicate mobile-number registration checks now normalize existing stored numbers as well as newly entered numbers, including legacy +63 / 63 formats. Login also matches normalized legacy numbers.
+- Added a Forgot Password entry point with an honest explanation that SMS OTP recovery is not yet active.
+
+Important limitation:
+- A working password reset requires an SMS OTP provider account and credentials. No provider was selected or configured, so this release does NOT claim to send OTPs or reset passwords. Customers who forget passwords must contact the store until SMS is configured.
+
+Preservation / safety:
+- No customer accounts, sessions, orders, products, inventory, catalog, photos, or store settings were intentionally changed.
+- Existing local backend/.env is intentionally not included in this update archive; keep the working .env in your existing project folder. Do not replace it with .env.example.
+- Private Firebase service-account keys are not included.
+
+Validation: Node syntax checks passed for backend/server.js, backend/firestore-data.js, and extracted inline JavaScript. ZIP integrity checked. No live Firestore or real browser checkout test performed.

@@ -1,0 +1,69 @@
+{
+  "storeName": "Karen's FreshPalengke",
+  "description": "Online Talipapa & Grocery — sariwa, sulit at convenient.",
+  "contactNumber": "",
+  "address": "",
+  "operatingHours": "",
+  "deliveryFee": 0,
+  "freeDeliveryMinimum": 0,
+  "minimumOrder": 0,
+  "deliveryAreas": [
+    {
+      "name": "Barangay Payompon",
+      "fee": 0,
+      "active": false
+    },
+    {
+      "name": "Barangay 1",
+      "fee": 0,
+      "active": false
+    },
+    {
+      "name": "Barangay 2",
+      "fee": 0,
+      "active": false
+    },
+    {
+      "name": "Barangay 3",
+      "fee": 0,
+      "active": false
+    },
+    {
+      "name": "Barangay 4",
+      "fee": 0,
+      "active": false
+    },
+    {
+      "name": "Barangay 5",
+      "fee": 0,
+      "active": false
+    },
+    {
+      "name": "Barangay 6",
+      "fee": 0,
+      "active": false
+    },
+    {
+      "name": "Barangay 7",
+      "fee": 0,
+      "active": false
+    },
+    {
+      "name": "Barangay 8",
+      "fee": 0,
+      "active": false
+    },
+    {
+      "name": "Barangay Tayamaan",
+      "fee": 0,
+      "active": false
+    },
+    {
+      "name": "GCFI",
+      "fee": 0,
+      "active": false
+    }
+  ],
+  "municipality": "Mamburao",
+  "acceptOrders": true
+}

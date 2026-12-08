@@ -1,0 +1,28 @@
+FRESHPALENGKE v9.0 — IMPLEMENTATION / VALIDATION REPORT
+
+Source base: v8.4.1_Order_Inventory_Integrity
+Scope of this package: restore Admin authentication and prepare a v9.0 hardened
+release candidate while retaining existing business workflows.
+
+Verified by static inspection:
+- Admin API endpoints already using requireAdmin are now protected by a real
+  server-side session check.
+- Admin login no longer returns authenticated=true without a password.
+- Admin session endpoint checks a live session; logout invalidates it.
+- Admin cookie is HttpOnly and SameSite=Strict, and Secure on HTTPS/production.
+- Admin login uses timing-safe comparison and a basic per-IP lockout.
+- Admin UI no longer sets adminAuthenticated=true unconditionally.
+
+Not verified / still required:
+- Actual browser login/logout test against a running backend.
+- Confirm ADMIN_PASSWORD is configured in the user's actual backend hosting environment.
+- Live Firestore security-rule deployment and verification.
+- Live Firestore concurrency and recovery tests.
+- Backup restore drill and production-host persistent-storage test.
+- Performance measurements on real mobile data and devices.
+- Full customer/admin end-to-end regression test.
+
+No live Firestore documents were read or modified by this packaging process. No
+Firebase security rules were deployed. No credentials were generated or changed.
+This is a production-hardening candidate, not a claim that every production-readiness
+check has passed.

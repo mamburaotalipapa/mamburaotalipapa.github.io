@@ -1,0 +1,22 @@
+Karen's FreshPalengke v8.3 – Customer Account & Order History
+
+Base: v8.2 Customer Checkout Autofill
+
+New in v8.3:
+- Registered customers can update their full name from Aking Account.
+- Profile name is validated on the server and saved to the existing customer account record.
+- The canonical profile name is returned by the authenticated customer profile endpoint and refreshed in the browser after login/profile load.
+- Mobile number remains read-only because it is the account's login identifier; changing it safely requires a separate verified-phone flow (SMS/OTP), which is not configured.
+
+Retained from v8.2:
+- Authenticated customer order history and receipts.
+- Reorder from previous orders, using current product availability and current prices.
+- Saved addresses, wishlist sync, customer notifications and guest checkout.
+- Checkout autofill, Firestore catalog/inventory/orders, payment management, tracking and delivery management.
+
+Checks performed:
+- Node syntax checks passed for server.js, firestore-data.js and the Firestore lifecycle test script.
+- npm package version updated to 8.3.0.
+- Health endpoint reports v8.3 and Firestore connectivity status.
+
+Testing still required on the user's environment: login, edit/save profile name, reload/re-login to confirm persistence, inspect order history/receipt, and try reorder with current prices/stock.

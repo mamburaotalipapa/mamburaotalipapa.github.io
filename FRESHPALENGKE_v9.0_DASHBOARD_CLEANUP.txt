@@ -1,0 +1,6 @@
+FreshPalengke v9.0 – Dashboard Cleanup
+
+- Centered the desktop navigation and guest/account status alignment.
+- Removed hard-coded sample/demo orders and sample customer rows from the frontend seed data.
+- Actual backend/Firestore orders and customer activity remain intact and will populate the dashboard when loaded.
+- No customer accounts, Firestore records, or order records were deleted.

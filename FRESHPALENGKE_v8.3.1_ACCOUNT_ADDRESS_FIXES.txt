@@ -1,0 +1,14 @@
+Karen's FreshPalengke v8.3.1 – Account Session, Mobile Number & Address Fixes
+
+Based on v8.3.1 changes:
+- Expired/invalid customer sessions now clear stale local account identity and return the customer to the login/register view.
+- Added authenticated mobile-number change endpoint. Requires current password, validates Philippine mobile format, and prevents duplicate account numbers.
+- Account profile now offers Change Mobile Number; updated number is saved to the customer's account and local login identifier.
+- Delivery address no longer requires a house number. Customer must provide a usable street, sitio, purok, or landmark description so the rider can locate the address.
+- Updated checkout and saved-address labels to clarify that house number is not required.
+
+Notes:
+- Changing a registered mobile number requires a valid account session and current password. If the customer cannot access their account, store/admin-assisted identity recovery is required; do not change accounts based only on a phone call or unverified request.
+- Historical orders retain the phone number recorded when each order was placed; new orders use the updated account number.
+- No SMS/OTP provider is configured in this release.
+- Existing Firebase/Firestore, inventory, orders, payments, delivery, tracking, customer order history, and guest checkout are preserved.

@@ -1,0 +1,12 @@
+FRESHPALENGKE v9.0 — DATA MANAGEMENT UPDATE
+
+Permanent Admin Dashboard feature: Data Management.
+- Delete All Orders: removes Firestore orders and orderRequests, plus local order cache.
+- Delete Customer Accounts: clears local registered customer accounts and active sessions.
+- Clear Inventory History: removes Firestore and local inventory movement history.
+
+Every deletion requires an exact typed confirmation and admin session. Product catalog, categories, prices, current stock quantities, photos, store settings, delivery/payment settings, promotions, and reviews are excluded. Deleting order history does not restore stock quantities.
+
+Desktop header alignment: centered primary navigation between equal-width side columns; guest status/account actions centered below. Mobile CSS is retained.
+
+Firebase credentials remain external. backend/.env points to E:/FreshPalengke-Secrets/firebase-service-account.json; do not include or share the service-account JSON.
