@@ -1,0 +1,15 @@
+const fs=require('fs'), vm=require('vm');
+const src=fs.readFileSync('/mnt/data/v55work/index.html','utf8');
+const a=src.indexOf('function fpFormatStockQty');
+const b=src.indexOf('function fpCustomerStockHTML',a);
+const code=src.slice(a,b);
+const ctx={window:{fpPublicStoreSettings:{}},Number, String, Array, Math};
+vm.createContext(ctx);vm.runInContext(code,ctx);
+const product={stock:50,stockUnit:'pcs',unit:'pcs',opts:[['Small pack',20],['Large pack',30]],sellingOptions:[{optionId:'a1',sellingMethod:'piece',label:'Small pack',stockVariantLabel:'Small',availableQty:4,inventoryUnit:'pcs'},{optionId:'b2',sellingMethod:'piece',label:'Large pack',stockVariantLabel:'Large',availableQty:9,inventoryUnit:'pcs'}]};
+const rows=ctx.fpCustomerStockRows(product);
+if(rows.length!==2||rows[0].label!=='Small'||rows[1].label!=='Large'||rows[0].qty!==4||rows[1].qty!==9) throw new Error('PCS variant test failed: '+JSON.stringify(rows));
+console.log('PASS two PCS variants remain distinct:',rows);
+const sameName={stock:2,opts:[['Small',1]],sellingOptions:[{optionId:'s1',sellingMethod:'size',stockVariantLabel:'Small'}],sizePricing:{options:[{optionId:'s1',stockVariantLabel:'Small'}]}};
+const size=ctx.fpCustomerStockRows(sameName);
+if(size[0].label!=='Small') throw new Error('same-name canonical label failed');
+console.log('PASS same canonical/customer label remains Small');
